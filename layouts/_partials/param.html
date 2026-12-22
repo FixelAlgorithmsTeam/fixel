@@ -1,0 +1,3 @@
+{{ $params := .page.Params }}
+{{ if .page.Params.variant_of }}{{ $params = partial "product-params.html" .page }}{{ end }}
+{{ return index $params .key }}

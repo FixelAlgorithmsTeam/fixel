@@ -1,0 +1,72 @@
+# Built with Hugo 0.172.4
+baseURL = "https://fixelalgorithms.co/"
+locale = "en-us"
+title = "Fixel Algorithms"
+timeZone = "America/New_York"
+disableKinds = ["taxonomy", "term"]
+disableHugoGeneratorInject = true
+enableRobotsTXT = false                       # robots.txt is shipped from static/
+
+# The support and buy pages are hand written HTML; our own files, so allowed
+[security]
+  allowContent = ['! ^text/org$']
+
+[pagination]
+  pagerSize = 5
+  path = "page"
+
+[permalinks]
+  [permalinks.page]
+    news = "/news/:year/:month/:slug/"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderHooks.link]
+      useEmbedded = 'never'                  # leave link targets exactly as written
+    [markup.goldmark.renderer]
+      unsafe = true                           # posts contain raw HTML
+    [markup.goldmark.parser]
+      autoHeadingIDType = "github"
+      wrapStandAloneImageWithinParagraph = false
+      [markup.goldmark.parser.attribute]
+        block = true
+        title = true
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['\[', '\]'], ['$$', '$$']]
+          inline = [['\(', '\)'], ['$', '$']]
+  [markup.highlight]
+    noClasses = false
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+  page = ["html"]
+
+# Popup fragments, generated per product from its front matter
+[outputFormats]
+  [outputFormats.rss]
+    mediaType = "application/rss+xml"
+    baseName = "rss"
+  [outputFormats.versionhistory]
+    mediaType = "text/html"
+    baseName = "version-history"
+    isHTML = true
+    notAlternative = true
+  [outputFormats.systemrequirements]
+    mediaType = "text/html"
+    baseName = "system-requirements"
+    isHTML = true
+    notAlternative = true
+  [outputFormats.minimumrequirements]
+    mediaType = "text/html"
+    baseName = "minimum-requirements"
+    isHTML = true
+    notAlternative = true
+  [outputFormats.upgradepolicy]
+    mediaType = "text/html"
+    baseName = "upgrade-policy"
+    isHTML = true
+    notAlternative = true

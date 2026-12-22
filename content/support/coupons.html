@@ -1,0 +1,84 @@
+---
+title: 'Fixel Algorithms Coupons page'
+url: /support/coupons.html
+---
+<section class="container">
+	<div class="row">
+		<h2 class="home-title">Coupons Page</h2>
+		<p class="product-subtitle text-center">Redeeming Purchases from Deals Websites</p>
+	</div>
+</section>
+
+<section>
+	<div class="home-product-badges" style="margin-top:20px; padding-top:10px;">
+		
+		<div class="container">
+			
+			<div class="row">
+				
+				<div class="col-md-8 col-md-offset-2">
+					<p style="margin-top:25px; margin-bottom:25px; font-size: 100%">Please do as following to redeem the coupon you've received:
+						<ul>
+							<li>Select the Fixel Algorithms product from the drop down list.</li>
+							<li>Wrote / Paste the coupon you received in the coupon text box.</li>
+							<li>Click on the <code>Acquire the Product!</code> button.</li>
+						</ul>
+						You'll then be transfered to page for purchase with the updated price according to the coupon code. Make sure you insert a valid email as you'll get the download link of the product via email.
+					</p>
+					
+					<select name="product" id="product" class="dropdown-select">
+						<option value="">Select product from the list...</option>
+						<option value="FixelContrastica2">Fixel Contrastica 2 PS</option>
+						<option value="FixelDetailizer2">Fixel Detailizer 2 PS</option>
+						<option value="FixelEdgeHancer2">Fixel EdgeHancer 2 PS</option>
+						<option value="FixelZoneSelector1">Fixel Zone Selector 1 PS</option>
+					</select>
+					
+					<input type="text" id="coupon" placeholder="Type or paste the coupon...">
+					<button id="getDiscount" onclick="clickHandler()" class="btn btn-primary-blue">Acquire the Product!</button>
+					<input type="text" id="email_address">
+					
+					<p id="confirmation_text"></p>
+				</div> <!-- offset -->
+			</div> <!-- row -->
+		</div> <!-- container -->
+	</div> <!-- outer -->
+	
+</section>
+
+<section>
+	<div class="container margin-bottom-60">
+		<div class="row">
+			<div class="col-sm-6 support" id="contact-us">
+			</div>
+			<div class="col-sm-6 faq" style="padding-left:20px">
+				{{< mailchimp >}}
+			</div>
+		</div>
+	</div>
+</section>
+
+<script type="text/javascript">
+	// Plain text for the coupon page
+function clickHandler() {
+    var baseURL = "https://fixelalgorithms.onfastspring.com/";
+    var product = document.getElementById('product').value;
+    var coupon = document.getElementById('coupon').value;
+    var email = document.getElementById('email_address').value;
+
+    if (email != "") { return; }
+    var productURL = baseURL + product + "?coupon=" + coupon;
+
+    if (product == "" || coupon == "") {
+        alert("Warning!\n\nPlease make sure to have selected a product, and entered a coupon!")
+        return;
+    }
+
+    window.open(productURL);
+
+    var txt = "Clicking the blue button above should have opened a new webpage, where you can acquire the discounted product. In case you have problems, please point your browser to: <br/><br/>" +
+    "<b><a href='" + productURL + "'>" + productURL + "</a></b>"
+
+    document.getElementById('confirmation_text').innerHTML = txt;
+}
+</script>

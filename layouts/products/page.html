@@ -1,0 +1,33 @@
+{{ define "main" }}
+{{ $p := partial "product-params.html" . }}
+<div class="container" vocab="http://schema.org/" typeof="SoftwareApplication">
+    <div class="row">
+        <div class="col-sm-9" role="main">
+            {{ partial "product/overview.html" $p }}
+            {{ partial "product/features.html" $p }}
+            <hr class="hr-products" style="margin-top:25px; margin-bottom:25px">
+            {{ partial "product/showcase.html" $p }}
+            <hr class="hr-products" style="margin-top:25px; margin-bottom:25px">
+            {{ partial "product/resources.html" $p }}
+            <hr class="hr-products" style="margin-top:25px; margin-bottom:25px">
+            {{ partial "product/buy.html" $p }}
+            {{ if $p.reviews }}
+                <hr class="hr-products" style="margin-top:25px; margin-bottom:25px">
+                {{ partial "product/reviews.html" $p }}
+            {{ else }}
+                <div style="margin-bottom:40px"></div>
+            {{ end }}
+            {{ partial "product/modals.html" $p }}
+        </div> <!-- main -->
+
+        <aside class="col-sm-3 hidden-xs" role="complementary">
+            {{ partial "sidebar-products.html" . }}
+        </aside>
+    </div> <!-- row -->
+
+    <!-- Structured Data META tags -->
+    {{ range $p.schema }}
+    <meta property="{{ .property }}" content="{{ .content }}"/>
+    {{ end }}
+</div> <!-- container -->
+{{ end }}

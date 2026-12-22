@@ -1,0 +1,5 @@
+{{ $needed := .Params.beforeafter }}
+{{ range partial "param.html" (dict "page" . "key" "showcase") }}
+    {{ if eq .type "beforeafter" }}{{ $needed = true }}{{ end }}
+{{ end }}
+{{ return $needed }}

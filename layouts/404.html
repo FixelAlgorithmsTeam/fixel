@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="container">
+    <div class="row">
+        <div class="highlight-box text-center" style="width: 100%;">
+            <h1 class="home-title">Page not found</h1>
+            <p class="product-subtitle">The page may have moved, or the address has a typo.</p>
+            <hr class="hr-products" style="margin-top:30px; margin-bottom:30px">
+            <p>
+                {{ range slice (slice "Products" "/") (slice "News" "/news/") (slice "Support" "/support/") (slice "Buy" "/buy/") }}
+                <a class="btn btn-primary-red" role="button" style="margin: 5px; min-width: 130px" href="{{ index . 1 }}">{{ index . 0 }}</a>
+                {{- end }}
+            </p>
+        </div>
+    </div>
+</div>
+{{ end }}

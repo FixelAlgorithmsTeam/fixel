@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+{{ partial "head.html" . }}
+<body{{ if partial "param.html" (dict "page" . "key" "sidebar") }} data-spy="scroll" data-target=".sidenav"{{ end }}>
+
+    <div class="wrapper">
+
+        {{ partial "nav.html" . }}
+
+        <div id="page-content">
+            {{ block "main" . }}{{ end }}
+        </div>
+
+        {{ partial "footer.html" . }}
+
+    </div> <!-- END WRAPPER -->
+
+    {{ partial "scripts.html" . }}
+</body>
+
+</html>

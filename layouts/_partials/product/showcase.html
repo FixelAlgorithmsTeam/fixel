@@ -1,0 +1,36 @@
+<section id="{{ .family }}-example">
+    {{ range $i, $block := .showcase }}
+        {{ if $i }}<hr class="hr-images" style="margin-top:50px; margin-bottom:50px">{{ end }}
+        {{ if eq .type "beforeafter" }}
+        <div class="row">
+            <div class="twentytwenty-container" style="height: {{ .height }}px">
+                <img src="{{ .before }}" alt="Before" width="{{ .width }}" height="{{ .height }}" class="img-responsive img-center"/>
+                <img src="{{ .after }}" alt="After" width="{{ .width }}" height="{{ .height }}" class="img-responsive img-center" property="screenshot"/>
+            </div>
+        </div>
+        {{ else if eq .type "image" }}
+        <div class="row">
+            <img src="{{ .src }}" alt="{{ .alt }}" width="{{ .width }}"{{ with .height }} height="{{ . }}"{{ end }} class="img-responsive img-center{{ if .framed }} img-rounded img-shadow{{ end }}"{{ if .framed }} property="image"{{ end }}/>
+        </div>
+        {{ else if eq .type "video" }}
+        <div class="row">
+            <div class="center">
+                <iframe width="{{ .width }}" height="{{ .height }}" src="{{ .src }}" frameborder="0" allowfullscreen style="display: block; margin: 0 auto"></iframe>
+            </div>
+        </div>
+        {{ else if eq .type "tour" }}
+        <h2 style="margin-bottom:40px">{{ .title }}</h2>
+        {{ partial "product/feature-row.html" .features }}
+        <div class="row">
+            {{ $many := gt (len .images) 1 }}
+            {{ range .images }}
+                {{ if $many }}<div class="col-md-4">{{ end }}
+                <img class="img-responsive img-center img-rounded img-shadow" width="{{ .width }}" height="{{ .height }}" src="{{ .src }}" property="image" alt="{{ .alt }}">
+                {{ if $many }}</div>{{ end }}
+            {{ end }}
+        </div>
+        {{ else }}
+            {{ errorf "unknown showcase block type %q" .type }}
+        {{ end }}
+    {{ end }}
+</section>

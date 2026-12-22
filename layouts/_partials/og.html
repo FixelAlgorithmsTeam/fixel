@@ -1,0 +1,8 @@
+{{ with .Params.og }}
+    {{ with .image }}<meta property="og:image" content="{{ . }}" />{{ end }}
+    {{ with .image_width }}<meta property="og:image:width" content="{{ . }}" />{{ end }}
+    {{ with .image_height }}<meta property="og:image:height" content="{{ . }}" />{{ end }}
+    {{ with .title }}<meta property="og:title" content="{{ . }}" />{{ end }}
+    {{ with .description }}<meta property="og:description" content="{{ . }}" />{{ end }}
+    {{ with .url }}<meta property="og:url" content="{{ . }}" />{{ end }}
+{{ end }}

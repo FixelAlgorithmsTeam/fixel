@@ -1,0 +1,7 @@
+<div class="image-container" style="{{ .Get "style" | safeCSS }}">
+	<img class="center-img" src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" style="{{ .Get "style" | safeCSS }}">
+	<div class="image-text-block" style="max-width: calc(100% - 20px);">
+		<h3>Created with <span style="font-family:MammaGamma; color:rgb(239, 74, 74)">Fixel Algorithms</span></h3>
+		<p>{{ .Inner | .Page.RenderString }}</p>
+	</div>
+</div>

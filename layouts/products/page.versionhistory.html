@@ -1,0 +1,20 @@
+<div class="modal-header licensing-header">
+	<button type="button" class="close licensing-close" data-dismiss="modal" aria-hidden="true">&times;</button>
+	<h4 class="modal-title licensing-title" id="myModalLabel">Version History</h4>
+</div>
+<div class="modal-body small feature-text">
+	<h3 class="licensing-title">{{ .Params.buy_title | default .Params.name }} Version History</h3>
+	{{ range .Params.version_history }}
+	<h4 class="licensing-title">Version {{ .version }}</h4>
+	{{ with .released }}<p>{{ . | safeHTML }}</p>{{ end }}
+	<ul>
+		{{ range .notes }}<li>{{ . | safeHTML }}</li>
+		{{ end }}
+	</ul>
+	{{ with .footnote }}<p>{{ . | safeHTML }}</p>{{ end }}
+	{{ with .md5 }}<p>MD5 - <code>{{ . }}</code>.</p>{{ end }}
+	{{ end }}
+</div>
+<div class="modal-footer licensing-footer">
+	<button type="button" class="close licensing-close" data-dismiss="modal" aria-hidden="true">&times;</button>
+</div>

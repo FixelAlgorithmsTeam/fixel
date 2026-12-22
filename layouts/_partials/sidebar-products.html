@@ -1,0 +1,18 @@
+<div class="products-sidebar hidden-print" role="complementary" data-spy="affix" data-offset-top="60" data-offset-bottom="">
+    <ul class="nav sidenav products-sidenav">
+        <li class="sidebar-products-title hidden-sm">PRODUCTS</li>
+        {{ range partial "current-products.html" . }}
+        {{ $family := .Params.family }}
+        <li>
+            <a href="/products/{{ $family }}/">{{ upper .Params.family_title }}</a>
+            <ul class="nav">
+                <li><a href="#{{ $family }}-overview">Overview</a></li>
+                <li><a href="#{{ $family }}-example">Showcase</a></li>
+                <li><a href="#{{ $family }}-docs">Resources</a></li>
+                <li><a href="#{{ $family }}-buy">Buy</a></li>
+                {{ if .Params.reviews }}<li><a href="#{{ $family }}-reviews">Reviews</a></li>{{ end }}
+            </ul>
+        </li>
+        {{ end }}
+    </ul>
+</div>

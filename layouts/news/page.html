@@ -1,0 +1,26 @@
+{{ define "main" }}
+
+<section>
+	<div class="container">
+		<div class="news-wrapper">
+			<article class="row news-article">
+				<h3 class="news-title">{{ .Title }} <span class="news-date">{{ .Date.Format "2 January 2006" }}</span></h3>
+				{{ .Content }}
+			</article>	
+		</div>
+		<!-- <div id="commento"></div>
+		<script src="https://cdn.commento.io/js/commento.js"></script> -->
+		
+		<div class="commentbox"></div>
+		<script src="https://unpkg.com/commentbox.io/dist/commentBox.min.js"></script>
+		<script type="text/javascript">commentBox('5717222076973056-proj', {textColor: '#F8F8FF'});</script>
+	</div>
+</section>
+<section>
+	<div class="container">
+
+			{{ partial "mailchimp.html" . }}
+
+	</div>
+</section>
+{{ end }}

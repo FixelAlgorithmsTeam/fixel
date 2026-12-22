@@ -1,0 +1,71 @@
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>{{ .Title }}</title>
+    <meta name="description" content="Fixel Algorithms – Image Processing Algorithms">
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/rss.xml">
+
+    <!-- FAVICON-->
+    <!-- https://realfavicongenerator.net/ -->
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ef4a4a">
+    <meta name="theme-color" content="#ffffff">
+
+    {{ partial "og.html" . }}
+
+    <!-- Bootstrap -->
+    <!--    <link href="/css/bootstrap.min.css" rel="stylesheet"> -->
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+	
+	<!-- Font Awesome -->
+	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+	<!-- Font MammaGamma See https://www.onlinewebfonts.com/download/1d8209e6e1d626b5657d1a5b99ea9572 -->
+	<!-- Loaded in Theme.css -->
+	<!-- <link href="//db.onlinewebfonts.com/c/1d8209e6e1d626b5657d1a5b99ea9572?family=MammaGamma" rel="stylesheet" type="text/css"/> -->
+
+    <!--    Site CSS - minified or not-->
+    <!-- <link href="/css/main.css" rel="stylesheet"> -->
+    <link href="/css/Theme.css" rel="stylesheet">
+
+    {{ if partial "needs-beforeafter.html" . }}
+    <link href="/css/twentytwenty.min.css" rel="stylesheet">
+    {{ end }}
+
+    {{ if .Params.math }}
+    <script>
+        MathJax = {tex: {inlineMath: [['$','$'], ['\\(','\\)']]}};
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    {{ end }}
+
+    <!-- ======= IUBENDA - Comment out when serving the website locally ======= -->
+
+    <script type="text/javascript">
+        var _iub = _iub || [];
+        _iub.csConfiguration = {
+            cookiePolicyId: 7880251,
+            siteId: 578286,
+            lang: "en"
+        };
+    </script>
+    <script type="text/javascript" src="//cdn.iubenda.com/cookie_solution/safemode/iubenda_cs.js" charset="UTF-8" async></script>
+
+    <!-- ======= IUBENDA END ================================================== -->
+	
+	<!-- Fast Spring (FastSpring) Popup StoreFront -->
+	
+	<script
+		id="fsc-api"
+		src="https://d1f8f9xcsvx3ha.cloudfront.net/sbl/0.7.9/fastspring-builder.min.js"
+		type="text/javascript"
+		data-storefront="fixelalgorithms.onfastspring.com/popup-fixelalgorithms">
+	</script>
+
+
+</head>

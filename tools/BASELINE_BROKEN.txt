@@ -1,0 +1,19 @@
+404 /news/images/FixelPixelGear2/PixelGearQuickStartGuide006.png
+404 /news/images/FixelPixelGear2/PixelGearQuickStartGuide011.png
+404 /news/images/FixelPixelGear2/PixelGearQuickStartGuide019.jpg
+404 /news/images/FixelPixelGear2/PixelGearQuickStartGuide020.png
+404 /products/contrastica/minimum-requirements.html
+404 /products/contrastica/version-history.html
+404 /products/detailizer/minimum-requirements.html
+404 /products/detailizer/pdf/Fixel Detailizer 2.5 PS QuickStart.pdf
+404 /products/detailizer/version-history.html
+404 /products/edgehancer/minimum-requirements.html
+404 /products/edgehancer/pdf/UserManual.pdf
+404 /products/edgehancer/version-history.html
+404 /products/fftwizard/minimum-requirements.html
+404 /products/fftwizard/version-history.html
+404 /products/fftwuzard2/
+404 /products/zoneselector/minimum-requirements.html
+404 /products/zoneselector/pdf/Fixel Zone Selector 1 PS User Manual.pdf
+404 /products/zoneselector/version-history.html
+404 /rss.xml

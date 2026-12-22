@@ -1,0 +1,55 @@
+{{ define "main" }}
+<section class="container">
+	<div class="row">
+		<h1 class="home-title" style="margin-bottom:10px">News and Updates</h1>
+		<p class="product-subtitle text-center">A Blog from the Developers</p>
+	</div>  
+</section>
+
+{{ $pager := .Paginate (where .RegularPages "Params.hidden" "ne" true) }}
+<section>
+	<div class="container">
+		<div class="news-wrapper">
+			{{ range $i, $post := $pager.Pages }}
+			<article class="row news-article">
+
+				<h3 class="news-title"><a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> <span class="news-date">{{ $post.Date.Format "02 January 2006" }}</span></h3>
+				{{ $post.Summary }}
+			</article>
+			{{ if ne $i 4 }}
+				<hr class="hr-products" style="margin-top: 30px; margin-bottom:10px">
+			{{ end }}
+			{{ end }}
+		</div>
+	</div>
+</section>
+
+{{ if gt $pager.TotalPages 1 }}
+	<section class="container">
+		<div class="row text-center">
+			<ul class="pagination">
+				{{ if $pager.HasPrev }}
+					<li><a href="{{ $pager.Prev.URL }}">&laquo;</a></li>
+				{{ else }}
+					<li class="disabled"><a href="#">&laquo;</a></li>
+				{{ end }}
+
+				{{ range $pager.Pagers }}
+					{{ if eq .PageNumber $pager.PageNumber }}
+						<li class="active"><a href="#">{{ .PageNumber }}</a></li>
+					{{ else }}
+						<li><a href="{{ .URL }}">{{ .PageNumber }}</a></li>
+					{{ end }}
+				{{ end }}
+
+				{{ if $pager.HasNext }}
+					<li><a href="{{ $pager.Next.URL }}">&raquo;</a></li>
+				{{ else }}
+					<li class="disabled"><a href="#">&raquo;</a></li>
+				{{ end }}
+			</ul>
+
+		</div>
+	</section>
+{{ end }}
+{{ end }}

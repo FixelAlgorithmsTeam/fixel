@@ -1,0 +1,27 @@
+    <!-- script src="/js/vendor/jquery-1.11.0.min.js"></script -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+    <!-- script src="/js/vendor/bootstrap.min.js"></script -->
+    <script src="https://netdna.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    {{ if partial "needs-beforeafter.html" . }}
+    <script src="/js/vendor/jquery.event.move.min.js"></script>
+    <script src="/js/vendor/jquery.twentytwenty.min.js"></script>
+    <script> $(window).load(function() { $(".twentytwenty-container").twentytwenty() }); </script>
+    {{ end }}
+
+    {{ if eq .Params.class "support" }}
+    <script src="/js/faq-patrol.min.js"></script>
+    {{ end }}
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-137375242-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-137375242-1');
+</script>
+
+    

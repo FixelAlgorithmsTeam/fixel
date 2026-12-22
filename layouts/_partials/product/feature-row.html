@@ -1,0 +1,9 @@
+<div class="row">
+    {{ $col := cond (eq (len .) 4) "col-md-3" "col-md-4" }}
+    {{ range . }}
+    <div class="{{ $col }}">
+        <h3 class="feature-title {{ .css }}">{{ .title | safeHTML }}</h3>
+        <p class="feature-text" property="description">{{ .text | safeHTML }}</p>
+    </div>
+    {{ end }}
+</div>

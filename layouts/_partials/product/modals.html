@@ -1,0 +1,9 @@
+{{ range partial "product/popups.html" . }}
+<div class="modal fade" id="{{ .id }}" tabindex="-1" role="dialog" aria-labelledby="{{ .label }}" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content licensing-content">
+            <!-- content from {{ .file }} is loaded here -->
+        </div>
+    </div>
+</div>
+{{ end }}

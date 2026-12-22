@@ -1,0 +1,12 @@
+{{ $popups := slice }}
+{{ with .requirements }}
+    {{ $minimum := eq .title "Minimum Requirements" }}
+    {{ $popups = $popups | append (dict "label" .title "file" (cond $minimum "minimum-requirements.html" "system-requirements.html") "id" (cond $minimum "modalDialogMinimumRequirements" "modalDialogSystemRequirements")) }}
+{{ end }}
+{{ if .version_history }}
+    {{ $popups = $popups | append (dict "label" "Version History" "file" "version-history.html" "id" "modalDialogVersionHistory") }}
+{{ end }}
+{{ if .upgrade_policy }}
+    {{ $popups = $popups | append (dict "label" "Upgrade Policy" "file" "upgrade-policy.html" "id" "modalDialogUpgradePolicy") }}
+{{ end }}
+{{ return $popups }}

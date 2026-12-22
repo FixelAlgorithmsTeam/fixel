@@ -1,3 +1,10 @@
-_site/
-.sass-cache/
-.jekyll-metadata
+.env
+.hugo_build.lock
+__pycache__/
+assets/*
+public/
+resources/_gen/
+tools/Artifacts/
+
+# Exclude
+!assets/assets.json

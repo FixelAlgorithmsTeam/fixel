@@ -1,0 +1,7 @@
+<div class="highlight-box text-center" style="width: 100%;" id="{{ .family }}-overview">
+    <h1 class="home-title" property="name">{{ .name }}</h1>
+    <p class="product-subtitle">{{ .subtitle | safeHTML }}</p>
+    {{ with .hero }}<img class="img-rounded img-responsive img-shadow" width="{{ .width }}" height="{{ .height }}" src="{{ .src }}" alt="{{ .alt }}">{{ end }}
+</div>
+
+<p class="author-caption">BY FIXEL ALGORITHMS</p>

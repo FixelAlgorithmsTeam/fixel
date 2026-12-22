@@ -1,0 +1,5 @@
+{{- $attrs := "" -}}
+{{- with .Title }}{{ $attrs = printf ` title="%s"` (. | htmlEscape) }}{{ end -}}
+{{- range $key, $value := .Attributes }}{{ $attrs = printf `%s %s="%s"` $attrs $key (printf "%v" $value | htmlEscape) }}{{ end -}}
+{{- $img := printf `<img src="%s" alt="%s"%s />` (.Destination | safeURL | string | htmlEscape) (.PlainText | htmlUnescape | htmlEscape) $attrs | safeHTML -}}
+{{- if .IsBlock }}<p>{{ $img }}</p>{{ else }}{{ $img }}{{ end -}}

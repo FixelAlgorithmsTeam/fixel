@@ -1,0 +1,271 @@
+/apple-touch-icon.png
+/buy/images/cc.png
+/css/Theme.css
+/css/twentytwenty.min.css
+/favicon-16x16.png
+/favicon-32x32.png
+/images/CCExt.png
+/images/aescripts-fixel.png
+/images/aescripts-logo.png
+/js/faq-patrol.min.js
+/js/vendor/jquery.event.move.min.js
+/js/vendor/jquery.twentytwenty.min.js
+/manifest.json
+/news/images/CommentoFeatures002.png
+/news/images/CommentoLogo.svg
+/news/images/FixelAlgorithmsAvatar150px.png
+/news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 001.png
+/news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 002.png
+/news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 003.png
+/news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 004.png
+/news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 005.png
+/news/images/FixelContrastica3/FixelContrastica3Icon150px.png
+/news/images/FixelContrastica3/FixelContrastica3LocalContrastLevelImage.png
+/news/images/FixelContrastica3/FixelContrastica3LuminosityImage.png
+/news/images/FixelContrastica3/FixelContrastica3ResolutionImage.png
+/news/images/FixelContrastica3/FixelContrastica3ShowCase001.png
+/news/images/FixelContrastica3/FixelContrastica3ShowCase002.png
+/news/images/FixelContrastica3/FixelContrastica3ShowCase003.png
+/news/images/FixelDetailizer2Icon150px.png
+/news/images/FixelDetailizer3/BlogPost0001.png
+/news/images/FixelDetailizer3/BlogPost0002.png
+/news/images/FixelDetailizer3/BlogPost0003.png
+/news/images/FixelDetailizer3/BlogPost0004.png
+/news/images/FixelDetailizer3/BlogPost0005.png
+/news/images/FixelDetailizer3/BlogPost0006.png
+/news/images/FixelDetailizer3/BlogPost0007.png
+/news/images/FixelDetailizer3/BlogPost0008.png
+/news/images/FixelDetailizer3/BlogPost0009.png
+/news/images/FixelDetailizer3/BlogPost0010.png
+/news/images/FixelDetailizer3/BlogPost0011.png
+/news/images/FixelDetailizer3/BlogPost0012.png
+/news/images/FixelDetailizer3/BlogPost0013.png
+/news/images/FixelDetailizer3/BlogPost0014.png
+/news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 001.png
+/news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 002.png
+/news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 003.png
+/news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 004.png
+/news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 005.png
+/news/images/FixelDetailizer3/Fixel Detailizer 3 Logo.png
+/news/images/FixelDetailizer3/FixelDetailizer3SclaesImage001.png
+/news/images/FixelDetailizer3/FixelDetailizer3SclaesImage002.png
+/news/images/FixelDetailizer3/FixelDetailizer3SclaesImage003.png
+/news/images/FixelDetailizer3/FixelDetailizer3ShowCase001.png
+/news/images/FixelDetailizer3/FixelDetailizer3ShowCase002.png
+/news/images/FixelDetailizer3/FixelDetailizer3ShowCase003.png
+/news/images/FixelDetailizer3/FixelDetailizer3USMCompare.png
+/news/images/FixelDetailizerScales004.png
+/news/images/FixelEdgeHancer2/EdgeMaskRadiusAnalysisAnimated.png
+/news/images/FixelEdgeHancer2/FixelEdgeHancer2Icon150px.png
+/news/images/FixelEdgeHancer2/SharpeningInputImageAnimated.png
+/news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 001.png
+/news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 002.png
+/news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 003.png
+/news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 004.png
+/news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 005.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3EdgePreservingImage.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3Icon150px.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3LuminosityImage.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3RadiusImage.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3ShowCase001.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3ShowCase002.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3ShowCase003.png
+/news/images/FixelEdgeHancer3/FixelEdgeHancer3ThresholdImage.png
+/news/images/FixelFFTWizard/FFTFilterRemovePattern.gif
+/news/images/FixelFFTWizard/FixelFFTWizardBlogPostIcon.png
+/news/images/FixelFFTWizard/FixelFftWizardBackwardAnimation.png
+/news/images/FixelFFTWizard/FixelFftWizardForwardAnimation.png
+/news/images/FixelFftWizard2/FixelFftWizardSpectrumImage.png
+/news/images/FixelFftWizard2/SampleImage.png
+/news/images/FixelFftWizard2/SpectrumImage.png
+/news/images/FixelPixelGear2/Fixel PixelGear 2 Logo.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide001.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide002.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide003.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide004.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide005.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide007.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide008.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide009.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide010.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide012.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide013.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide014.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide015.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide016.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide017.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide018.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide021.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide022.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide023.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide024.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide025.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide026.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide027.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide028.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide029.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide030.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide031.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide032.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide033.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide034.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide035.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide036.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide037.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide038.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide039.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide040.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide041.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide042.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide043.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide044.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide045.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide046.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide047.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide048.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide049.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide050.png
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide051.jpg
+/news/images/FixelPixelGear2/PixelGearQuickStartGuide052.jpg
+/news/images/FixelRecolor1/Fixel Recolor 1.5 - User Interface 001.png
+/news/images/FixelRecolor1/Fixel Recolor Blog - Reference Image.png
+/news/images/FixelRecolor1/Fixel Recolor Icon.png
+/news/images/FixelRecolor1/Fixel Recolor UI Product Page.png
+/news/images/FixelRecolor1/FixelRecolorShowCaseImageAnimated.png
+/news/images/FixelRecolor1/PhotoshopGradientMap.png
+/news/images/FixelRecolor1/ReferenceImage3DColorsCube.png
+/news/images/FixelZoneSelector2/Fixel Zone Selector 2 - User Interface 001.png
+/news/images/FixelZoneSelector2/Fixel Zone Selector 2 - User Interface 002.png
+/news/images/FixelZoneSelector2/FixelZoneSelector2Icon150px.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorChannelsImage001.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorChannelsImage002.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorChannelsImage003.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorContrastImage001.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorContrastImage002.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorContrastImage003.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorContrastImage004.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorContrastImage005.png
+/news/images/FixelZoneSelector2/FixelZoneSelectorPresets.png
+/news/images/FixelZoneSelector2/ShowCase001Image001.png
+/news/images/FixelZoneSelector2/ShowCase001Image002.png
+/news/images/FixelZoneSelector2/ShowCase001Image003.png
+/news/images/FixelZoneSelector2/ShowCase001Image004.png
+/news/images/FixelZoneSelector2/ShowCase001Image005.png
+/news/images/FixelZoneSelector2/ShowCase001Image006.png
+/news/images/FixelZoneSelector2/ShowCase001Image007.png
+/news/images/FixelZoneSelector2/ShowCase002Image001.png
+/news/images/FixelZoneSelector2/ShowCase002Image002.png
+/news/images/FixelZoneSelector2/ShowCase003.png
+/news/images/FloMC01/FloMC01.png
+/news/images/FloMC01/blending_modes.jpg
+/news/images/FloMC01/layout.jpg
+/news/images/FloMC01/tree.jpg
+/news/images/LuminosityMask001/BlogPostIcon.png
+/news/images/LuminosityMask001/GrayScaleImageGeneration.png
+/news/images/LuminosityMask001/LuminosityMaskRecipesAnimated.png
+/news/images/LuminosityMask001/LuminosityMaskShowCaseAnimated.png
+/news/images/LuminosityMask001/MaskGenerator.png
+/news/images/LuminosityMask001/PhotoshopCurveTool.png
+/news/images/LuminosityMask002/ColorProfileOutputValue.png
+/news/images/LuminosityMask002/FixelZoneSelectorParametersAnimated.png
+/news/images/LuminosityMask002/GeneratingLightDarkMidCorrectColorSpace.png
+/news/images/LuminosityMask002/GeneratingLightDarkMidWrongColorSpace.png
+/news/images/LuminosityMask002/PhotoshopColorSettings.png
+/news/images/LuminosityMask002/PhotoshopDotGainVsFixelLuminosityMaskAnimated.png
+/news/images/LuminosityMask002/PhotoshopSGrayVsFixelLuminosityMaskAnimated.png
+/news/images/LuminosityMask002/ReferenceImage.png
+/news/images/LuminosityMask002/SimpleLiving.png
+/products/contrastica2/images/contrastica-after.jpg
+/products/contrastica2/images/contrastica-before.jpg
+/products/contrastica2/images/contrastica-highlight.jpg
+/products/contrastica2/images/contrastica2-after.jpg
+/products/contrastica2/images/contrastica2-before.jpg
+/products/contrastica2/images/contrastica25.png
+/products/contrastica2/resources/Fixel Contrastica 2 PS Installation Guide.pdf
+/products/contrastica2/resources/Fixel Contrastica 2 PS User Manual.pdf
+/products/contrastica3/images/Image001After.jpg
+/products/contrastica3/images/Image001Before.jpg
+/products/contrastica3/images/Image002After.jpg
+/products/contrastica3/images/Image002Before.jpg
+/products/contrastica3/images/Image003After.jpg
+/products/contrastica3/images/Image003Before.jpg
+/products/contrastica3/images/Image004After.jpg
+/products/contrastica3/images/Image004Before.jpg
+/products/contrastica3/images/PresentationImage.png
+/products/contrastica3/images/UserInterface.png
+/products/detailizer2/images/Fixel Detailizer UI.png
+/products/detailizer2/images/detailizer-after.jpg
+/products/detailizer2/images/detailizer-before.jpg
+/products/detailizer2/images/detailizer-hdr-after.jpg
+/products/detailizer2/images/detailizer-hdr-before.jpg
+/products/detailizer2/images/detailizer-highlight.jpg
+/products/detailizer2/images/detailizer-louis-after.jpg
+/products/detailizer2/images/detailizer-louis-before.jpg
+/products/detailizer2/images/detailizer.png
+/products/detailizer2/pdf/Fixel Detailizer 2.5 PS QuickStart.pdf
+/products/detailizer3/images/Image001After.jpg
+/products/detailizer3/images/Image001Before.jpg
+/products/detailizer3/images/Image002After.jpg
+/products/detailizer3/images/Image002Before.jpg
+/products/detailizer3/images/Image003After.jpg
+/products/detailizer3/images/Image003Before.jpg
+/products/detailizer3/images/PresentationImage.png
+/products/detailizer3/images/UserInterface.png
+/products/edgehancer2/images/edgehancer-after.jpg
+/products/edgehancer2/images/edgehancer-before.jpg
+/products/edgehancer2/images/edgehancer-butterfly-after.jpg
+/products/edgehancer2/images/edgehancer-butterfly-before.jpg
+/products/edgehancer2/images/edgehancer-highlight.jpg
+/products/edgehancer2/images/edgehancer.png
+/products/edgehancer2/pdf/UserManual.pdf
+/products/edgehancer3/images/Image001After.jpg
+/products/edgehancer3/images/Image001Before.jpg
+/products/edgehancer3/images/Image002After.jpg
+/products/edgehancer3/images/Image002Before.jpg
+/products/edgehancer3/images/PresentationImage.png
+/products/edgehancer3/images/UserInterface.png
+/products/fftwizard1/images/FFT Wizard Presentation Image.png
+/products/fftwizard1/images/Fixel FFT Wizard Feature Image Animated.png
+/products/fftwizard1/images/Fixel FFT Wizard UI Product Page.png
+/products/fftwizard2/images/FixelFftWizardForwardBackwardAnimation.png
+/products/fftwizard2/images/UserInterface.png
+/products/fftwizard2/images/UserInterfaceBase.png
+/products/pixelgear2/images/Image001After.jpg
+/products/pixelgear2/images/Image001Before.jpg
+/products/pixelgear2/images/Image002After.jpg
+/products/pixelgear2/images/Image002Before.jpg
+/products/pixelgear2/images/Image003After.jpg
+/products/pixelgear2/images/Image003Before.jpg
+/products/pixelgear2/images/Image004.png
+/products/pixelgear2/images/PresentationImage.png
+/products/pixelgear2/images/UserInterface001.png
+/products/pixelgear2/images/UserInterface002.png
+/products/pixelgear2/images/UserInterface003.png
+/products/recolor1/images/26573473081_5ec35a0dd9_h_After.jpg
+/products/recolor1/images/26573473081_5ec35a0dd9_h_Before.jpg
+/products/recolor1/images/Fixel Recolor 1.5 UI Product Page.png
+/products/recolor1/images/Fixel Recolor Presentation Image.png
+/products/recolor1/images/FixelRecolorColorGradingProcessAnimated.png
+/products/recolor1/images/cold-1284411_1920_After.jpg
+/products/recolor1/images/cold-1284411_1920_Before.jpg
+/products/zoneselector1/images/zoneselector-highlight.jpg
+/products/zoneselector1/images/zoneselector-sample.jpg
+/products/zoneselector1/images/zoneselector-screenshot.jpg
+/products/zoneselector1/pdf/Fixel Zone Selector 1 PS Installation Guide.pdf
+/products/zoneselector1/pdf/Fixel Zone Selector 1 PS User Manual.pdf
+/products/zoneselector2/images/Image001.png
+/products/zoneselector2/images/Image002.png
+/products/zoneselector2/images/PresentationImage.png
+/products/zoneselector2/images/UserInterface.png
+/safari-pinned-tab.svg
+/support/files/IntelOpenMP1_0_000.zip
+/support/images/Adobe-Add-ons-find-ZXP-installer.png
+/support/images/Fixel-Algorithms-Filter-menu.png
+/support/images/FixelContrastica3/FixelContrastica3UiLaunch.png
+/support/images/FixelDetailizer3/FixelDetailizer3UiLaunch.png
+/support/images/FixelEdgeHancer3/FixelEdgeHancer3UiLaunch.png
+/support/images/FixelFftWizard2/UiLaunch.png
+/support/images/FixelPixelGear2UiLaunch.png
+/support/images/FixelRecolorUiLaunch.png
+/support/images/FixelZoneSelector2/FixelZoneSelector2UiLaunch.png
+/support/images/Libiopenmp5MacOSPhotoshopCS6.png

@@ -1,0 +1,13 @@
+<section id="{{ .family }}-docs">
+    <h1>Resources</h1>
+    <div class="row">
+        {{ range .resources }}
+        <div class="col-sm-6">
+            <a href="{{ .url }}" title="{{ .title }}" target="_blank" class="hide-text {{ .icon }} pull-left img-circle img-documentation">{{ .title }}</a>
+            <h4>{{ .title }}</h4>
+            <p class="feature-text">{{ .text | safeHTML }}</p>
+        </div>
+        <div class="clearfix visible-xs"></div>
+        {{ end }}
+    </div>
+</section>

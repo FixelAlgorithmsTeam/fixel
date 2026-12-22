@@ -1,0 +1,27 @@
+<section style="margin-top: 60px; margin-bottom:10px" id="{{ .family }}-buy">
+    <div class="highlight-box text-center">
+        <h4 class="home-title">{{ .buy_title | default .name }}</h4>
+        <p class="product-subtitle small" property="offers" typeof="Offer">{{ .license }} <span property="price">{{ .price }}</span><meta property="priceCurrency" content="USD"/></p>
+
+        {{ $icons := dict "Windows" "windows" "macOS" "apple" }}
+        {{ range $i, $button := .buttons }}
+            {{ if $i }}<br>{{ end }}
+            {{ if eq .store "aescripts" }}
+        <a href="http://aescripts.com/authors/f-l/fixel-algorithms/" target="_blank" class="btn btn-primary btn-buy" role="button" property="downloadUrl">
+            <span class="program"><span class="app-mark" aria-hidden="true">Ae</span>After Effects &</span> <span class="program"><span class="app-mark" aria-hidden="true">Pr</span>Premiere</span><br>
+            <span class="cs6cc"><span class="b">Buy on aescripts+aeplugins</span></span>
+        </a>
+            {{ else }}
+        <a {{ if eq .store "fastspring" }}href="#" data-fsc-action="Reset,Add,Checkout" data-fsc-item-path-value="{{ .item }}"{{ else }}href="{{ .url }}" rel="nofollow"{{ end }} class="btn btn-primary-red btn-buy" role="button" property="downloadUrl">
+            Get Here<span class="cs6cc">{{ if eq .host "Photoshop" }}<span class="app-mark" aria-hidden="true">Ps</span>{{ end }}<span class="b">{{ .host }}</span> {{ .range | safeHTML }} <br> <span property="operatingSystem">{{ range .os }}<span class="os"><i class="fa fa-{{ index $icons . }}" aria-hidden="true"></i> {{ . }}</span> {{ end }}</span></span><span class="cs6cc" style="font-size:40%; margin-top:10px">Current Version: <span property="softwareVersion">{{ .version }}</span></span>
+        </a>
+                {{ if eq .store "sendowl" }}<script type="text/javascript" src="https://transactions.sendowl.com/assets/sendowl.js"></script>{{ end }}
+            {{ end }}
+        {{ end }}
+    </div>
+    <p class="author-caption" style="text-align: center; margin-bottom:30px; color:#777">
+        {{- range $i, $popup := partial "product/popups.html" . -}}
+            {{ if $i }} &middot; {{ end }}<a class="licensing" data-toggle="modal" href="{{ .file }}" data-target="#{{ .id }}">{{ .label }}</a>
+        {{- end -}}
+    </p>
+</section>

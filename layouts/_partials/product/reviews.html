@@ -1,0 +1,15 @@
+<section id="{{ .family }}-reviews">
+    <h1>Reviews &amp; Users Voice</h1>
+    {{ with .reviews_intro }}<p>{{ . | safeHTML }}</p>{{ end }}
+    <div class="row">
+        {{ range .reviews }}
+        <div class="col-sm-6">
+            <h3>{{ .title | safeHTML }}</h3>
+            <p class="review-title">{{ .byline | safeHTML }}
+                {{ with .stars }}{{ partial "product/stars.html" (int .) }}{{ end }}
+            </p>
+            <p class="feature-text">{{ .text | safeHTML }}</p>
+        </div>
+        {{ end }}
+    </div>
+</section>

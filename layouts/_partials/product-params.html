@@ -1,0 +1,7 @@
+{{ $params := .Params }}
+{{ with .Params.variant_of }}
+    {{ $base := site.GetPage (printf "/products/%s" .) }}
+    {{ if not $base }}{{ errorf "variant_of: no product %q (%s)" . $.RelPermalink }}{{ end }}
+    {{ $params = merge $base.Params (dict "buttons" $.Params.buttons) }}
+{{ end }}
+{{ return $params }}
