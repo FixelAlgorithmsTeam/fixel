@@ -21,7 +21,7 @@ There is no theme, no npm and no asset pipeline.
 | `static/`             | Served under the same paths: images, CSS, JavaScript and PDF                 |
 | `assets/`             | Source files (PSD, TIFF) and fonts. Not in Git, see Assets below             |
 | `archetypes/`         | The template of a new product page                                           |
-| `tools/`              | The site checker, its address lists, the asset script and the logo scripts   |
+| `tools/`              | Site checker and its address lists, asset, logo and panel image scripts      |
 | `hugo.toml`           | Configuration: permalinks, pagination, Markdown and popup output formats     |
 | `.github/workflows/`  | The publishing workflow                                                      |
 

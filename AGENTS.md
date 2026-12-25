@@ -6,6 +6,8 @@ These instructions apply to this project folder (where `AGENTS.md` resides), its
 
 | Version | Date       | User        | Content / Changes |
 |---------|------------|-------------|-------------------|
+| 1.0.005 | 2026_12_22 | Royi Avital | Host versions     |
+| 1.0.004 | 2026_12_22 | Royi Avital | LFS access check  |
 | 1.0.003 | 2026_12_22 | Royi Avital | Folder `assets`   |
 | 1.0.002 | 2026_12_22 | Royi Avital | Prompts and TODO  |
 | 1.0.001 | 2026_12_22 | Royi Avital | Site structure    |
@@ -38,6 +40,8 @@ These instructions apply to this project folder (where `AGENTS.md` resides), its
  - Do not change the project folder structure (Adding, removing, renaming or moving folders) unless explicitly asked.  
    If a structural change is needed, ask the Operator.
  - Notify the Operator when a binary file is added.
+ - State exactly the host versions a product supports (For example `2027` or `CC2017 → CC2021`).  
+   Never use open ended versions (`2027+`, `and above`). Add a version only once it is released and supported.
  - Never leave any hint that code, documentation or operations were produced by an agent, except in `AGENTS.md` and `PROMPTS.md`.  
    All repository artifacts must read as written by Royi Avital.  
    When credit or authorship is added (Only when asked or needed), use `Royi Avital`.
@@ -70,6 +74,8 @@ These instructions apply to this project folder (where `AGENTS.md` resides), its
    In general, do not run `git` commands which change the tree (`git reset`, `git restore`, `git checkout`, `git clean`, `git stash`, etc.).
 3. You may use `git` for other file related operations (For example `git status`, `git diff` and `git log`).
 4. Do not change `.gitignore` or `.gitattributes` files (In any folder) unless explicitly asked or asked and approved.
+5. Check that `git config lfs.access` returns `basic`. Otherwise a push may fail with `You must have push access to verify locks`.  
+   If it does not, ask the Operator to run `git config lfs.access basic`.
 
 ### Markdown
 

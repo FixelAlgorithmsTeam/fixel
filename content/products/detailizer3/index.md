@@ -72,11 +72,11 @@ resources:
   icon: common-doc-sprite common-installation-guide
   text: Installation guide for Fixel Detailizer 3.
 - title: Fixel Detailizer 3 - Multi Scale, Edge Preserving & Halos Free Sharpening
-  url: https://fixelalgorithms.co/news/2019/11/fixel-detailizer-3/index.html
+  url: ../../news/2019/11/fixel-detailizer-3/index.html
   icon: detailizer-doc-sprite detailizer-intro
   text: A blog post on Fixel Detailizer 3 and <em>Multi Scale, Edge Preserving &amp; Halos Free Sharpening</em>.
 - title: Fixel Detailizer 2
-  url: http://fixelalgorithms.co/products/detailizer2
+  url: ../detailizer2
   icon: detailizer-doc-sprite detailizer-quickstart
   text: The previous version of Fixel Detailzier (Compatible with Photoshop CS6).
 license: Multiplatform License
