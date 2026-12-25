@@ -7,11 +7,7 @@ outputs:
 - systemrequirements
 - versionhistory
 - upgradepolicy
-current: true
-weight: 20
 family_title: Detailizer
-aliases:
-- /products/detailizer/
 og:
   image: http://www.fixelalgorithms.co/products/detailizer3/images/PresentationImageSocial.png
   image_width: '200'

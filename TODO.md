@@ -8,12 +8,11 @@ Open tasks. Remove a task once it is done. Do not reuse its identifier.
 
 ## Detailizer 4
 
-The page is built but not linked: `content/products/detailizer4/index.md`.
+The page is live and `/products/detailizer/` points to it: `content/products/detailizer4/index.md`.
 
  - D1. Create the FastSpring product `FixelDetailizer4` and test the Buy button (Operator).
  - D2. Replace the pictures borrowed from Detailizer 3: before / after examples and the presentation image.
- - D4. Decide on an upgrade policy (Operator) and add it to the page.
- - D5. At launch: move `current`, `weight` and `aliases` from Detailizer 3, add `og` and update the date and MD5 of the release.
+ - D5. At launch: add `og` and update the date and MD5 of the release.
  - D6. Review `content/support/fixel-algorithms-support-detailizer4.html`. It is a copy of the support page: keep them in step or merge them.
  - D7. Review `content/news/2026-12-22-fixel-detailizer-4.md`. At launch update its date.
  - D8. Review the panel images, created by `tools/FixelDetailizerUi.py`.

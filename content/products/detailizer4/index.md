@@ -6,6 +6,11 @@ outputs:
 - html
 - systemrequirements
 - versionhistory
+- upgradepolicy
+current: true
+weight: 20
+aliases:
+- /products/detailizer/
 family: detailizer
 family_title: Detailizer
 name: Fixel Detailizer 4
@@ -153,4 +158,14 @@ version_history:
   - <code>Luminosity Mode</code> works in <code>YCgCo</code> (Default) or <code>Oklab</code>.
   - Available for Windows.
   md5: ea3d98d3dcfcb6855f513dc8c214ec6c
+upgrade_policy: |
+  <h3 class="licensing-title">Upgrade Policy</h3>
+  <ul>
+  <li>Customers who purchased Fixel Detailizer 3 are entitled to 50% discount on Fixel Detailizer 4.</li>
+  </ul>
+  <h3 class="licensing-title">Remarks</h3>
+  <ul>
+  <li>On launch of Fixel Detailizer 4 existing customers of Detailizer 3 received an email with a discount coupon.</li>
+  <li>If you didn't receive such email or bought Fixel Detailizer 3 after Fixel Detailizer 4 launch please contact us.</li>
+  </ul>
 ---
