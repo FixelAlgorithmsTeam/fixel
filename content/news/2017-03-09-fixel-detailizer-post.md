@@ -6,13 +6,13 @@ slug: fixel-detailizer-post
 ---
 ![Fixel Detailizer Presentation][1]
 
-Reposted with permission from [FloMC - Discover Fixel Detailizer 2.5](https://flosatat.wordpress.com/2017/03/05/discover-fixel-detailizer-2-5/).  
+Reposted with permission from [FloMC - Discover Fixel Detailizer 2.5](https://web.archive.org/web/20190915201924/https://flosatat.wordpress.com/2017/03/05/discover-fixel-detailizer-2-5/).  
 Fixel Algorithms develops a good deal of Photoshop plugins. In the following weeks, I am deep diving into some of them, starting with the extremely useful and powerful Fixel Detailizer.
 
 <!--more-->
 
 
-Reposted with permission from [FloMC - Discover Fixel Detailizer 2.5](https://flosatat.wordpress.com/2017/03/05/discover-fixel-detailizer-2-5/)
+Reposted with permission from [FloMC - Discover Fixel Detailizer 2.5](https://web.archive.org/web/20190915201924/https://flosatat.wordpress.com/2017/03/05/discover-fixel-detailizer-2-5/)
 
 # Discover Fixel Detailizer 2
 

@@ -233,7 +233,7 @@ We listened to the feedback of many of [Fixel EdgeHancer 2][02] users and used i
 We hope you'll find it useful as well and hope to hear your feedback to get even better with the upcoming iterations.
 
 
-{{< important >}}[Fixel EdgeHancer 3](<https://fixelalgorithms.co/products/edgehancer3/> "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") have extended [Fixel EdgeHancer 2](</products/edgehancer2> "Fixel EdgeHancer 2") to have Edge Preserving Engine. Yet when the option is disabled their output is very similar. Hence if you have [Fixel EdgeHancer 3](<https://fixelalgorithms.co/products/edgehancer3/> "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") you have no reason to buy [Fixel EdgeHancer 2](</products/edgehancer2> "Fixel EdgeHancer 2") unless *Adobe Photoshop CS6* compatibility is needed. Any user of [Fixel EdgeHancer 3](<https://fixelalgorithms.co/products/edgehancer3/> "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") can get [Fixel EdgeHancer 2](</products/edgehancer2> "Fixel EdgeHancer 2") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
+{{< important >}}[Fixel EdgeHancer 3](</products/edgehancer3/> "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") have extended [Fixel EdgeHancer 2](</products/edgehancer2> "Fixel EdgeHancer 2") to have Edge Preserving Engine. Yet when the option is disabled their output is very similar. Hence if you have [Fixel EdgeHancer 3](</products/edgehancer3/> "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") you have no reason to buy [Fixel EdgeHancer 2](</products/edgehancer2> "Fixel EdgeHancer 2") unless *Adobe Photoshop CS6* compatibility is needed. Any user of [Fixel EdgeHancer 3](</products/edgehancer3/> "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") can get [Fixel EdgeHancer 2](</products/edgehancer2> "Fixel EdgeHancer 2") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
 
 
 ## Resources
@@ -247,9 +247,9 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel EdgeHancer][98], [Image E
 [01]: /news/images/FixelEdgeHancer3/FixelEdgeHancer3Icon150px.png "Fixel EdgeHancer 3 Icon"
 [02]: /products/edgehancer2 "Fixel EdgeHancer 2"
 [03]: /support/fixel-edgehancer-3-installation-guide.html "Fixel EdgeHancer 3 Installation Guide"
-[97]: https://fixelalgorithms.co/products/edgehancer/ "Fixel EdgeHancer - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
-[98]: https://fixelalgorithms.co/products/edgehancer3/ "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[97]: /products/edgehancer/ "Fixel EdgeHancer - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
+[98]: /products/edgehancer3/ "Fixel EdgeHancer 3 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: </news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 001.png> "Figure 001 - Fixel EdgeHancer 3 User Interface"
 [Figure002]: </news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 002.png> "Figure 002 - Fixel EdgeHancer 3 User Interface Sections"
 [Figure003]: </news/images/FixelEdgeHancer3/Fixel EdgeHancer 3 - User Interface 003.png> "Figure 003 - Fixel EdgeHancer 3 User Interface (Settings Window)"

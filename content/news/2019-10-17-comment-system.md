@@ -32,5 +32,5 @@ Key Words: [Fixel Algorithms][099], [Fixel][099], [Photoshop][099], [Plug In][09
 
 [001]: /news/images/CommentoLogo.svg "Commento Logo"
 [002]: https://commento.io/ "Commento"
-[099]: https://fixelalgorithms.co "Fixel Algorithms"
+[099]: / "Fixel Algorithms"
 [Figure001]: /news/images/CommentoFeatures002.png "Commento Features"

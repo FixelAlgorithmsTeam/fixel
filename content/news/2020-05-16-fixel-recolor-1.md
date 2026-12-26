@@ -55,7 +55,7 @@ In any case we'll also email all users of [Fixel Recolor 1][98] with a link to t
 Enjoy...
 
 
-{{< important >}}For comprehensive overview of the [Fixel Recolor 1](<https://fixelalgorithms.co/products/recolor1/> "Fixel Recolor 1 - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In") Photoshop Plug In please advise the [Product Page](<https://fixelalgorithms.co/products/recolor1/> "Fixel Recolor 1 - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In") and the [User Guide](</news/2018/12/fixel-recolor-1/> "Fixel Recolor 1 - User Guide").{{< /important >}}
+{{< important >}}For comprehensive overview of the [Fixel Recolor 1](</products/recolor1/> "Fixel Recolor 1 - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In") Photoshop Plug In please advise the [Product Page](</products/recolor1/> "Fixel Recolor 1 - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In") and the [User Guide](</news/2018/12/fixel-recolor-1/> "Fixel Recolor 1 - User Guide").{{< /important >}}
 
 
 ## Resources
@@ -70,7 +70,7 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Recolor][97], [Color Grad
 [02]: https://github.com/adobe/spectrum-css "Adobe Spectrum - Adobe’s Design System"
 [03]: /news/2018/12/fixel-recolor-1/ "Fixel Recolor 1 - User Guide"
 [04]: /support/fixel-recolor-installation-guide.html "Fixel Recolor 1 - Installation Guide"
-[97]: https://fixelalgorithms.co/products/recolor/ "Fixel Recolor - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In"
-[98]: https://fixelalgorithms.co/products/recolor1/ "Fixel Recolor 1 - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[97]: /products/recolor/ "Fixel Recolor - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In"
+[98]: /products/recolor1/ "Fixel Recolor 1 - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: </news/images/FixelRecolor1/Fixel Recolor 1.5 - User Interface 001.png> "Figure 001 - Fixel Recolor 1.5 User Interface"

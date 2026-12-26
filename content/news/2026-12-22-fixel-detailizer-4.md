@@ -96,6 +96,6 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Detailizer][98], [Image E
 [02]: /products/detailizer3/ "Fixel Detailizer 3"
 [03]: /news/2019/11/fixel-detailizer-3/ "Fixel Detailizer 3 - Multi Scale, Edge Preserving & Halos Free Sharpening"
 [04]: /support/fixel-algorithms-support-detailizer4.html "Fixel Algorithms Support"
-[98]: https://fixelalgorithms.co/products/detailizer4/ "Fixel Detailizer 4 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[98]: /products/detailizer4/ "Fixel Detailizer 4 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: /news/images/FixelDetailizerScales004.png "Fixel Detailizer Multi Scale"

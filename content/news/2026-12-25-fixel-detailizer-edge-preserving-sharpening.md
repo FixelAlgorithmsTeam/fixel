@@ -1,5 +1,5 @@
 ---
-title: Fixel Detailizer - Edge Preserving & Halos Free Sharpening
+title: Fixel Detailizer - Multi Scale Edge Preserving & Halos Free Sharpening
 date: 2026-12-25
 author: Fixel Algorithms
 slug: fixel-detailizer-edge-preserving-sharpening
@@ -195,8 +195,8 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Detailizer][98], [Image E
 
 
 [01]: /news/images/FixelDetailizer2Icon150px.png "Fixel Detailizer Icon"
-[98]: https://fixelalgorithms.co/products/detailizer/ "Fixel Detailizer - Multi Frequency / Scale Details Booster - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[98]: /products/detailizer/ "Fixel Detailizer - Multi Frequency / Scale Details Booster - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: /news/images/FixelDetailizer3/BlogPost0001.png "Figure 001 - Reference Image"
 [Figure002]: /news/images/FixelDetailizer3/BlogPost0002.png "Figure 002 - Blurring Effect"
 [Figure003]: /news/images/FixelDetailizer3/BlogPost0003.png "Figure 003 - The Difference"

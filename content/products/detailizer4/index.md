@@ -85,7 +85,7 @@ reviews_intro: Fixel Detailizer is constantly among the <em>Best Sellers</em> an
 reviews:
 - title: Most Effective Sharpening Tool
   stars: 5
-  byline: <a href="http://www.gbphotosandframing.co.uk/" target="_blank">Geoff Baylis</a> - I’ve been using Fixel Detailizer for a number of months now and have found it to be the most effective sharpening tool I’ve used.
+  byline: <a href="https://web.archive.org/web/20190109060630/http://www.gbphotosandframing.co.uk/" target="_blank">Geoff Baylis</a> - I’ve been using Fixel Detailizer for a number of months now and have found it to be the most effective sharpening tool I’ve used.
   text: It's easier to control than the highpass filter and what areas you want to affect. I never will need sharpening the old way again (usm and so forth).
 - title: Make a photo come alive
   stars: 5

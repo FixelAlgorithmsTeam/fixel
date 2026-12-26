@@ -82,11 +82,11 @@ Key Words: [Multi Scale Sharpening][2], [Multi Scale Detail Enhancement][2], [Mu
 
 
 [1]: /news/images/FixelDetailizer2Icon150px.png "Fixel Detailizer 2"
-[2]: http://fixelalgorithms.co/products/detailizer/
+[2]: /products/detailizer/
 [3]: https://en.wikipedia.org/wiki/Multiresolution_analysis
 [4]: /news/images/FixelDetailizerScales004.png "Fixel Detailizer 2 Multi Scale"
 [5]: https://en.wikipedia.org/wiki/Pyramid_(image_processing)
 [6]: https://en.wikipedia.org/wiki/Stationary_wavelet_transform
 [7]: https://en.wikipedia.org/wiki/Ringing_artifacts
 [8]: http://www.davidebarranca.com/2014/07/introducing-fixel-detailizer/
-[9]: http://fixelalgorithms.co/products/detailizer/pdf/Fixel%20Detailizer%202.5%20PS%20QuickStart.pdf
+[9]: /products/detailizer2/pdf/Fixel%20Detailizer%202.5%20PS%20QuickStart.pdf

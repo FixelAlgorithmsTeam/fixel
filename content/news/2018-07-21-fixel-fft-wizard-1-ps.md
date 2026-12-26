@@ -12,7 +12,7 @@ In this post we'll cover the intuitive ideas behind it and how to use it for Ima
 <!--more-->
 
 
-{{< note >}}We have launched an updated version - [Fixel FFT Wizard 2](<https://fixelalgorithms.co/products/fftwizard2/> "Fixel FFT Wizard 2"). If you have Photoshop CC 2018 and above, you're advised to use it.{{< /note >}}
+{{< note >}}We have launched an updated version - [Fixel FFT Wizard 2](</products/fftwizard2/> "Fixel FFT Wizard 2"). If you have Photoshop CC 2018 and above, you're advised to use it.{{< /note >}}
 
 
 ## Background
@@ -41,7 +41,7 @@ Many users use to retouch scanned images or images with periodic pattern they wa
 
 We won't display full use case of that but you can read and watch many examples in the following resources:
 
- *  [Use FFT To Reduce Texture](http://www.tipsquirrel.com/use-fft-to-reduce-texture/)  
+ *  [Use FFT To Reduce Texture](https://web.archive.org/web/20210302134728/https://www.tipsquirrel.com/use-fft-to-reduce-texture/)  
     Blog post about DFT / FFT and how to use that to remove texture. Very clear and the work flow similar to ours.
  *  [Youtube - Photoshop FFT Tutorial](https://www.youtube.com/watch?v=vb4XFNC4MvU)  
     Simple tutorial and hands on on using FFT Plug In to retouch scanned images.
@@ -53,11 +53,11 @@ We won't display full use case of that but you can read and watch many examples 
     Tutorial from Retouch Pro forum user.
  *  [Youtube - Pattern Suppression in Photoshop](https://www.youtube.com/watch?v=FDM4lEw65j0)  
     Full tutorial, including installation, of FFT Plug In and use case.
- *  [FFT Filter With Photoshop Action](http://www.skeller.ch/ps/fft_action.php)  
+ *  [FFT Filter With Photoshop Action](https://web.archive.org/web/20210327023236/http://www.skeller.ch/ps/fft_action.php)  
     Blog post about utilizing FFT for reduction of pattern noise.
  *  [DPReview Forum - FFT Filter and Photoshop Action (Tutorial)](https://www.dpreview.com/forums/post/16172756)  
     A tutorial posted on DPReview Retouching forum about utilizing FFT Plug In.
- *  [Lynda - Using an FFT plugin to remove paper texture](https://www.lynda.com/Photoshop-tutorials/Using-FFT-plugin-remove-paper-texture/373087/385421-4.html)  
+ *  [Lynda - Using an FFT plugin to remove paper texture](https://web.archive.org/web/20150912005827/http://www.lynda.com/Photoshop-tutorials/Using-FFT-plugin-remove-paper-texture/373087/385421-4.html)  
     Lynda tutorial about utilizing FFT. Behind a [Paywall](https://en.wikipedia.org/wiki/Paywall).
 
 All of them has the same basic idea:
@@ -84,7 +84,7 @@ Yet there is demand for such solutions:
  *  [Reddit - FFT Filter](https://www.reddit.com/r/photoshop/comments/7npjwk/fftfilter/).
  *  [DPReview Forum - FFT (Fourier Filters) with Photoshop - For Larger Images](https://www.dpreview.com/forums/post/42187590).
  *  [Luminous Landscape - Free Mac Photoshop FFT / IFFT 64-bit Plugins for CC 2015 (OS 10.9+)](http://forum.luminous-landscape.com/index.php?topic=107038.0).
- *  [macOS Photoshop CS5, CS6, CC, CC 2015﻿ FFT / IFFT Filters (64 BIT)](http://djjoofa.com/download/fft_mac_ps_cc_2015).
+ *  [macOS Photoshop CS5, CS6, CC, CC 2015﻿ FFT / IFFT Filters (64 BIT)](https://web.archive.org/web/20210920163130/http://djjoofa.com/download/fft_mac_ps_cc_2015).
  *  [Photoshop Gurus Community Forum - FFT Plugin for Macs by Dj Joofa Being Made Available](https://www.photoshopgurus.com/forum/threads/fft-plugin-for-macs-by-dj-joofa-being-made-available.56261/).
  *  [Operation Photo Rescue's Online Community - FFT for 64bit Photoshop](http://www.operationphotorescue.org/forum/index.php?topic=3108.0).
  *  [RetouchPro - Here is FFT for 64 bit Photoshop](https://www.retouchpro.com/forum/tools/software/32395).
@@ -225,30 +225,30 @@ We hope you enjoy it and find it useful in your work flow.
 If you do, we'll be happy if you share your cases with us.
 
 
-{{< note >}}We have launched an updated version - [Fixel FFT Wizard 2](<https://fixelalgorithms.co/products/fftwizard2/> "Fixel FFT Wizard 2"). If you have Photoshop CC 2018 and above, you're advised to use it.{{< /note >}}
+{{< note >}}We have launched an updated version - [Fixel FFT Wizard 2](</products/fftwizard2/> "Fixel FFT Wizard 2"). If you have Photoshop CC 2018 and above, you're advised to use it.{{< /note >}}
 
 
 ## Resources
 
- *  [Use FFT To Reduce Texture](http://www.tipsquirrel.com/use-fft-to-reduce-texture/).
+ *  [Use FFT To Reduce Texture](https://web.archive.org/web/20210302134728/https://www.tipsquirrel.com/use-fft-to-reduce-texture/).
  *  [Youtube - Photoshop FFT Tutorial](https://www.youtube.com/watch?v=vb4XFNC4MvU).
  *  [Youtube - Using FFT Filter for Photoshop to Remove Old Paper Texture](https://www.youtube.com/watch?v=SUqsm9_iCbQ).
  *  [Youtube - FFT Photoshop Action](https://www.youtube.com/watch?v=3jeOsgM5NMs).
  *  [Youtube - Using an FFT Filter to Remove Repeating Patterns](https://www.youtube.com/watch?v=yyox358zIRw&t=232s).
  *  [Youtube - Pattern Suppression in Photoshop](https://www.youtube.com/watch?v=FDM4lEw65j0).
- *  [FFT Filter With Photoshop Action](http://www.skeller.ch/ps/fft_action.php).
+ *  [FFT Filter With Photoshop Action](https://web.archive.org/web/20210327023236/http://www.skeller.ch/ps/fft_action.php).
  *  [DPReview Forum - FFT Filter and Photoshop Action (Tutorial)](https://www.dpreview.com/forums/post/16172756).
  *  [Adobe Photoshop Forum - Are There Any FFT (Fast Fourier Transform) Plug In's for Photoshop CC](https://forums.adobe.com/thread/2198154)?
  *  [Adobe Photoshop Feedback Forum - Photoshop: FFT Based Pattern Remover (Filter)](https://feedback.photoshop.com/photoshop_family/topics/fft_based_pattern_remover_as_a_filter).
  *  [Reddit - FFT Filter](https://www.reddit.com/r/photoshop/comments/7npjwk/fftfilter/).
  *  [DPReview Forum - FFT (Fourier Filters) with Photoshop - For Larger Images](https://www.dpreview.com/forums/post/42187590).
  *  [Luminous Landscape - Free Mac Photoshop FFT / IFFT 64-bit Plugins for CC 2015 (OS 10.9+)](http://forum.luminous-landscape.com/index.php?topic=107038.0).
- *  [macOS Photoshop CS5, CS6, CC, CC 2015﻿ FFT / IFFT Filters (64 BIT)](http://djjoofa.com/download/fft_mac_ps_cc_2015).
+ *  [macOS Photoshop CS5, CS6, CC, CC 2015﻿ FFT / IFFT Filters (64 BIT)](https://web.archive.org/web/20210920163130/http://djjoofa.com/download/fft_mac_ps_cc_2015).
  *  [Photoshop Gurus Community Forum - FFT Plugin for Macs by Dj Joofa Being Made Available](https://www.photoshopgurus.com/forum/threads/fft-plugin-for-macs-by-dj-joofa-being-made-available.56261/).
  *  [Operation Photo Rescue's Online Community - FFT for 64bit Photoshop](http://www.operationphotorescue.org/forum/index.php?topic=3108.0).
  *  [RetouchPro - Here is FFT for 64 bit Photoshop](https://www.retouchpro.com/forum/tools/software/32395).
  *  [RetouchPro - Developing Mac Photoshop 64 bit FFT / IFFT Plug In's](https://www.retouchpro.com/forum/tools/software/38446).
- *  [Lynda - Using an FFT Plug In to Remove Paper Texture](https://www.lynda.com/Photoshop-tutorials/Using-FFT-plugin-remove-paper-texture/373087/385421-4.html)  
+ *  [Lynda - Using an FFT Plug In to Remove Paper Texture](https://web.archive.org/web/20150912005827/http://www.lynda.com/Photoshop-tutorials/Using-FFT-plugin-remove-paper-texture/373087/385421-4.html)  
     Behind a [Paywall](https://en.wikipedia.org/wiki/Paywall).
  *	[Smiley Man - Introducing Fixel FFT Wizard for Scanned Photos Restoration (Korean)](https://blog.naver.com/yhpqyey231/221409791395).  
  	[Translation into English](https://translate.google.com/translate?sl=auto&tl=en&u=https%3A%2F%2Fblog.naver.com%2Fyhpqyey231%2F221409791395).
@@ -273,13 +273,13 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel FFT Wizard][98], [FFT][98
 [03]: https://en.wikipedia.org/wiki/Digital_image_processing "Wikipedia - Digital Image Processing"
 [04]: https://en.wikipedia.org/wiki/Discrete_Fourier_transform "Wikipedia - Discrete Fourier Transform"
 [05]: https://en.wikipedia.org/wiki/Fast_Fourier_transform "Wikipedia - Fast Fourier Transform"
-[06]: https://fixelalgorithms.co/products/fftwizard/ "Fixel FFT Wizard Product Page"
-[80]: https://fixelalgorithms.co/products/fftwizard2/ "Fixel FFT Wizard 2"
+[06]: /products/fftwizard/ "Fixel FFT Wizard Product Page"
+[80]: /products/fftwizard2/ "Fixel FFT Wizard 2"
 [88]: /news/2018/03/luminosity-mask-001 "Luminosity Mask - How Does It (Really) Works?"
 [88]: http://fotographee.com/tutorial-image-editing-luminosity-masks/ "Luminosity Mask: The Complete Kickstarter’s Guide"
 [88]: https://www.youtube.com/watch?v=xvjno4d8uJ8 "How to Generate the Classic Luminosity Masks Using Mask / Channel Operations (Add, Subtract, Intersect [Multiply])"
-[98]: https://fixelalgorithms.co/products/fftwizard/ "Fixel FFT Wizard"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[98]: /products/fftwizard/ "Fixel FFT Wizard"
+[99]: / "Fixel Algorithms"
 [Figure001]: /news/images/LuminosityMask001/GrayScaleImageGeneration.png "Figure 001 - Extracting Luminosity Channel from RGB Image"
 [Figure002]: /news/images/LuminosityMask001/MaskGenerator.png "Figure 002 - Mapping Grayscale Image into Luminosity Mask"
 [Figure003]: /news/images/LuminosityMask001/LuminosityMaskShowCaseAnimated.png "Figure 003 - Luminosity Mask Generation"

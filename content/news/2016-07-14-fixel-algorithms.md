@@ -20,4 +20,4 @@ Key Words: [Fixel Algorithms][3], [Fixel][3], [Algorithms][3], [Image Processing
 
 [1]: /news/images/FixelAlgorithmsAvatar150px.png "Fixel Algorithms"
 [2]: mailto:fixel@fixelalgorithms.com
-[3]: http://fixelalgorithms.co
+[3]: /

@@ -72,7 +72,7 @@ The suggested matching is given by:
 
 <p><br></p>
 
-Since for this demonstration we use `sRGB` we configured Grayscale Color Space to [sGray Color Mode](http://retrofist.com/sgray/).  
+Since for this demonstration we use `sRGB` we configured Grayscale Color Space to [sGray Color Mode](https://web.archive.org/web/20170224224453/http://retrofist.com/sgray/).  
 We won't get into too much details, yet this is a crucial step and any one not doing it creates miss match in the Math employed.  
 This is one of the artifact some of the current generators of Luminosity Masks ignore which means their Math in the Channels tab doesn't match the properties of the RGB image.  
 
@@ -241,7 +241,7 @@ We used free Panels / Scripts by major vendors as of April 2018.
  *  [Video - How to Generate the Classic Luminosity Masks Using Mask / Channel Operations (Add, Subtract, Intersect [Multiply])](https://www.youtube.com/watch?v=xvjno4d8uJ8).
  *  [Video - How to Generate the Classic Luminosity Masks Using Calculations (16 Bit Mode)](https://www.youtube.com/watch?v=43JbFIOckrM).
  *  [Video - Selecting Using Luminosity Masks (Using Curve Tool)](https://www.youtube.com/watch?v=la-zWPwjuQw).
- *	[Luminosity Mask - How Does It (Really) Work?](https://fixelalgorithms.co/news/2018/03/luminosity-mask-001/index.html) - Introduction to Luminosity Mask concept.
+ *	[Luminosity Mask - How Does It (Really) Work?](/news/2018/03/luminosity-mask-001/index.html) - Introduction to Luminosity Mask concept.
 
 
 [comment]: <# (https://fstoppers.com/education/how-create-luminosity-masks-better-retouching-111111 for Luminosity Mask using Calculations.)>

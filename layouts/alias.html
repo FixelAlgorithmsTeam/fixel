@@ -1,0 +1,11 @@
+{{- /* The redirect pages of `aliases` and of the first pager page. The redirect is relative, so it stays on the
+       current host (`hugo server`). The canonical address is absolute, as search engines expect. */ -}}
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<title>{{ .Permalink }}</title>
+		<link rel="canonical" href="{{ .Permalink }}">
+		<meta charset="utf-8">
+		<meta http-equiv="refresh" content="0; url={{ (urls.Parse .Permalink).Path }}">
+	</head>
+</html>

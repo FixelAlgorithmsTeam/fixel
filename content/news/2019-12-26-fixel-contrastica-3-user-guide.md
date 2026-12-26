@@ -237,7 +237,7 @@ We listened to the feedback of many of [Fixel Contrastica 2][02] users and used 
 We hope you'll find it useful as well and hope to hear your feedback to get even better with the upcoming iterations.
 
 
-{{< important >}}[Fixel Contrastica 3](<https://fixelalgorithms.co/products/contrastica3/> "Fixel Contrastica 3 - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In") & [Fixel Contrastica 2](</products/contrastica2> "Fixel Contrastica 2") have completely different local & global contrast enhancement engines which produce different results. Many find them to work greatly side by side as they find each one better for different images. [Fixel Contrastica 2](</products/contrastica2> "Fixel Contrastica 2") also provides *Adobe Photoshop CS6 Compatibility*. Hence any user of [Fixel Contrastica 3](<https://fixelalgorithms.co/products/contrastica3/> "Fixel Contrastica 3 - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In") can get [Fixel Contrastica 2](</products/contrastica2> "Fixel Contrastica 2") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
+{{< important >}}[Fixel Contrastica 3](</products/contrastica3/> "Fixel Contrastica 3 - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In") & [Fixel Contrastica 2](</products/contrastica2> "Fixel Contrastica 2") have completely different local & global contrast enhancement engines which produce different results. Many find them to work greatly side by side as they find each one better for different images. [Fixel Contrastica 2](</products/contrastica2> "Fixel Contrastica 2") also provides *Adobe Photoshop CS6 Compatibility*. Hence any user of [Fixel Contrastica 3](</products/contrastica3/> "Fixel Contrastica 3 - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In") can get [Fixel Contrastica 2](</products/contrastica2> "Fixel Contrastica 2") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
 
 
 ## Resources
@@ -251,9 +251,9 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Contrastica][98], [Image 
 [01]: /news/images/FixelContrastica3/FixelContrastica3Icon150px.png "Fixel Contrastica 3 Icon"
 [02]: /products/contrastica2 "Fixel Contrastica 2"
 [03]: /support/fixel-contrastica-3-installation-guide.html "Fixel Contrastica 3 Installation Guide"
-[97]: https://fixelalgorithms.co/products/contrastica/ "Fixel Contrastica - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In"
-[98]: https://fixelalgorithms.co/products/contrastica3/ "Fixel Contrastica 3 - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[97]: /products/contrastica/ "Fixel Contrastica - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In"
+[98]: /products/contrastica3/ "Fixel Contrastica 3 - Smart and Simple Local and Global Contrast Intensifier - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: </news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 001.png> "Figure 001 - Fixel Contrastica 3 User Interface"
 [Figure002]: </news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 002.png> "Figure 002 - Fixel Contrastica 3 User Interface Sections"
 [Figure003]: </news/images/FixelContrastica3/Fixel Contrastica 3 - User Interface 003.png> "Figure 003 - Fixel Contrastica 3 User Interface (Settings Window)"

@@ -32,7 +32,7 @@ This version adds the following features:
 This user guide presents [Fixel FFT Wizard 2][98] to the user with simple guidelines on how to use properly to achieve optimal results.
 
 
-{{< note >}}The new UI Technology requires Adobe Photoshop CC 2018 and above. For CS6 compatibility the user should use [Fixel FFT Wizard 1](<https://fixelalgorithms.co/products/fftwizard1/> "Fixel FFT Wizard 1 - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In").{{< /note >}}
+{{< note >}}The new UI Technology requires Adobe Photoshop CC 2018 and above. For CS6 compatibility the user should use [Fixel FFT Wizard 1](</products/fftwizard1/> "Fixel FFT Wizard 1 - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In").{{< /note >}}
 
 
 ## Installation
@@ -173,8 +173,8 @@ There are some simple guidelines to keep in order to maximize the effectiveness 
  *	With Photoshop Version CC 2018 and above it is advised to use [Paint Symmetry feature in order to paint on all 4 quadrants at once](https://www.youtube.com/watch?v=T0krNYjawyE).
  *	In order to prevent quantization errors, it is recommended to use the Fixel FFT Wizard 2 Plug In][98] in 16 / 32 Bit Mode.
  *	There are many tutorials about FFT Denoising in Photoshop (All work with the same idea). Here are those we selected to share:
-	*	[Use FFT To Reduce Texture](http://www.tipsquirrel.com/use-fft-to-reduce-texture/).
-	*	[FFT FILTER WITH PHOTOSHOP ACTION](http://www.skeller.ch/ps/fft_action.php).
+	*	[Use FFT To Reduce Texture](https://web.archive.org/web/20210302134728/https://www.tipsquirrel.com/use-fft-to-reduce-texture/).
+	*	[FFT FILTER WITH PHOTOSHOP ACTION](https://web.archive.org/web/20210327023236/http://www.skeller.ch/ps/fft_action.php).
 
 Looking for *Texture Removal*, *Pattern Denoising* or *FFT Photoshop* in YouTube will yield many more guides / tutorials.
 
@@ -198,10 +198,10 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel FFT Wizard][98], [Image R
 [03]: /support/fixel-fft-wizard-2-installation-guide.html "Fixel FFT Wizard 2 Installation Guide"
 [04]: /news/2018/07/fixel-fft-wizard-1-ps/index.html "Fixel FFT Wizard 1 - Blog Post"
 [05]: https://www.youtube.com/watch?v=FDM4lEw65j0 "Pattern Suppressor Tutorial v2"
-[96]: https://fixelalgorithms.co/products/fftwizard/ "Fixel FFT Wizard - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In"
-[97]: https://fixelalgorithms.co/products/fftwizard1/ "Fixel FFT Wizard 1 - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In"
-[98]: https://fixelalgorithms.co/products/fftwizard2/ "Fixel FFT Wizard 2 - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[96]: /products/fftwizard/ "Fixel FFT Wizard - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In"
+[97]: /products/fftwizard1/ "Fixel FFT Wizard 1 - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In"
+[98]: /products/fftwizard2/ "Fixel FFT Wizard 2 - Free Pattern Suppression FFT (Fast Fourier Transform) Filter - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: /products/fftwizard2/images/UserInterfaceBase.png "Figure 001 - Fixel FFT Wizard 2 User Interface"
 [Figure002]: /products/fftwizard2/images/UserInterface.png "Figure 002 - Fixel FFT Wizard 2 User Interface Sections"
 [Figure003]: /news/images/FixelFftWizard2/SampleImage.png "Figure 003 - Fixel FFT Wizard 2 Sample Image"

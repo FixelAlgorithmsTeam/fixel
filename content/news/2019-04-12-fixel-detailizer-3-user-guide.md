@@ -232,7 +232,7 @@ We listened to the feedback of many of [Fixel Detailizer 2][02] users and used i
 We hope you'll find it useful as well and hope to hear your feedback to get even better with the upcoming iterations.
 
 
-{{< important >}}[Fixel Detailizer 3](<https://fixelalgorithms.co/products/detailizer3/> "Fixel Detailizer 3 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In") & [Fixel Detailizer 2](</products/detailizer2> "Fixel Detailizer 2") have completely different sharpening engines which produce different results. Many find them to work greatly side by side as they find each one better for different images. Hence any user of [Fixel Detailizer 3](<https://fixelalgorithms.co/products/detailizer3/> "Fixel Detailizer 3 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In") can get [Fixel Detailizer 2](</products/detailizer2> "Fixel Detailizer 2") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
+{{< important >}}[Fixel Detailizer 3](</products/detailizer3/> "Fixel Detailizer 3 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In") & [Fixel Detailizer 2](</products/detailizer2> "Fixel Detailizer 2") have completely different sharpening engines which produce different results. Many find them to work greatly side by side as they find each one better for different images. Hence any user of [Fixel Detailizer 3](</products/detailizer3/> "Fixel Detailizer 3 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In") can get [Fixel Detailizer 2](</products/detailizer2> "Fixel Detailizer 2") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
 
 
 ## Resources
@@ -249,9 +249,9 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Detailizer][98], [Image E
 [03]: /support/fixel-detailizer-3-installation-guide.html "Fixel Detailizer 3 Installation Guide"
 [04]: https://www.youtube.com/watch?v=G-sO5rKc2B0 "DoubleUSM 2 Video - Dark and Light Halos"
 [05]: https://cc-extensions.com/products/doubleusm/ "DoubleUSM 2 Product Page"
-[97]: https://fixelalgorithms.co/products/detailizer/ "Fixel Detailizer - Multi Frequency / Scale Details Booster - Adobe Photoshop Plug In"
-[98]: https://fixelalgorithms.co/products/detailizer3/ "Fixel Detailizer 3 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[97]: /products/detailizer/ "Fixel Detailizer - Multi Frequency / Scale Details Booster - Adobe Photoshop Plug In"
+[98]: /products/detailizer3/ "Fixel Detailizer 3 - Multi Frequency / Scale Halos Free Details Booster - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: </news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 001.png> "Figure 001 - Fixel Detailizer 3 User Interface"
 [Figure002]: </news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 002.png> "Figure 002 - Fixel Detailizer 3 User Interface Sections"
 [Figure003]: </news/images/FixelDetailizer3/Fixel Detailizer 3 - User Interface 003.png> "Figure 003 - Fixel Detailizer 3 User Interface (Settings Window)"

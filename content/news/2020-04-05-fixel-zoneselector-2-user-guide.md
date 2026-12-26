@@ -206,7 +206,7 @@ We listened to the feedback of many of [Fixel Zone Selector 2][02] users and use
 We hope you'll find it useful as well and hope to hear your feedback to get even better with the upcoming iterations.
 
 
-{{< important >}}[Fixel Zone Selector 2](<https://fixelalgorithms.co/products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") have extended [Fixel Zone Selector 1](</products/zoneselector1> "Fixel Zone Selector 1") with many new features. Yet [Fixel Zone Selector 2](<https://fixelalgorithms.co/products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") doesn't support Photoshop CS6. Hence if you have [Fixel Zone Selector 2](<https://fixelalgorithms.co/products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") you have no reason to buy [Fixel Zone Selector 1](</products/zoneselector1> "Fixel Zone Selector 1") unless *Adobe Photoshop CS6* compatibility is needed. Any user of [Fixel Zone Selector 2](<https://fixelalgorithms.co/products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") can get [Fixel Zone Selector 1](</products/zoneselector1> "Fixel Zone Selector 1") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
+{{< important >}}[Fixel Zone Selector 2](</products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") have extended [Fixel Zone Selector 1](</products/zoneselector1> "Fixel Zone Selector 1") with many new features. Yet [Fixel Zone Selector 2](</products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") doesn't support Photoshop CS6. Hence if you have [Fixel Zone Selector 2](</products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") you have no reason to buy [Fixel Zone Selector 1](</products/zoneselector1> "Fixel Zone Selector 1") unless *Adobe Photoshop CS6* compatibility is needed. Any user of [Fixel Zone Selector 2](</products/zoneselector2/> "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In") can get [Fixel Zone Selector 1](</products/zoneselector1> "Fixel Zone Selector 1") for 50% discount. See *Upgrade Policy* in the respective product pages or *Contact Us*.{{< /important >}}
 
 
 ## Resources
@@ -222,9 +222,9 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Zone Selector][98], [Imag
 [03]: /support/fixel-zoneselector-2-installation-guide.html "Fixel Zone Selector 2 Installation Guide"
 [04]: /news/2018/03/luminosity-mask-001/index.html "Luminosity Mask - How Does It (Really) Work?"
 [05]: /news/2018/11/luminosity-mask-002/index.html "Luminosity Mask Done Right!"
-[97]: https://fixelalgorithms.co/products/zoneselector/ "Fixel Zone Selector - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
-[98]: https://fixelalgorithms.co/products/zoneselector2/ "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[97]: /products/zoneselector/ "Fixel Zone Selector - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
+[98]: /products/zoneselector2/ "Fixel Zone Selector 2 - Simple, Smart & Effective Edge Enhancer Filter - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: </news/images/FixelZoneSelector2/Fixel Zone Selector 2 - User Interface 001.png> "Figure 001 - Fixel Zone Selector 2 User Interface"
 [Figure002]: </news/images/FixelZoneSelector2/Fixel Zone Selector 2 - User Interface 002.png> "Figure 002 - Fixel Zone Selector 2 User Interface Sections"
 [Figure003]: </news/images/FixelZoneSelector2/Fixel Zone Selector 2 - User Interface 003.png> "Figure 003 - Fixel Zone Selector 2 User Interface (Settings Window)"

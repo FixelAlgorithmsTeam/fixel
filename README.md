@@ -35,7 +35,7 @@ Files in `static/` are kept out of Git LFS by the last rule in `.gitattributes`,
 | `/products/<name>/`                | `content/products/<name>/index.md`        | `products/page.html`          |
 | `/products/<name>/<popup>.html`    | The same front matter                     | `products/page.<format>.html` |
 | `/products/<name>/TZ.html`, `R...` | `content/products/variants/*.md`          | `products/page.html`          |
-| `/products/<family>/`              | `aliases` of the current product          | Redirect by Hugo              |
+| `/products/<family>/`              | `aliases` of the current product          | `alias.html` (Redirect)       |
 | `/news/`, `/news/page/<n>/`        | `content/news/`                           | `news/section.html`           |
 | `/news/<yyyy>/<mm>/<slug>/`        | `content/news/<file>.md`                  | `news/page.html`              |
 | `/support/`, `/support/<page>`     | `content/support/*.html`                  | `section.html`, `page.html`   |

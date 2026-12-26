@@ -145,9 +145,9 @@ In order manually remove these defects do as following:
  1. Activate the layer (Instead of the mask) by clicking its thumbnail in the Layers panel.
 {{< img src="/news/images/FixelPixelGear2/PixelGearQuickStartGuide018.png" alt="" title="Figure 018 - PixelGear 2 Removing Skin Defects" class="center-img" >}}
  2.	Choose the appropriate retouch tool, the `Spot Healing Brush`, the `Healing Brush` or the `Clone Stamp Tool`.
-{{< img src="/news/images/FixelPixelGear2/PixelGearQuickStartGuide019.jpg" alt="" title="Figure 019 - PixelGear 2 Removing Skin Defects" class="center-img" >}}
+{{< img src="/news/images/FixelPixelGear2/PixelGearQuickStartGuide019.png" alt="" title="Figure 019 - PixelGear 2 Removing Skin Defects" class="center-img" >}}
  3.	Zoom in and remove the defects.
-{{< img src="/news/images/FixelPixelGear2/PixelGearQuickStartGuide020.png" alt="" title="Figure 020 - PixelGear 2 Removing Skin Defects" class="center-img" >}}
+{{< img src="/news/images/FixelPixelGear2/PixelGearQuickStartGuide020.jpg" alt="" title="Figure 020 - PixelGear 2 Removing Skin Defects" class="center-img" >}}
 
 ### Adding Grain
 Sometimes, after smoothing a portrait, the image might not look *realistic* enough. One way to prevent this is adding some grain to the retouched areas.  
@@ -342,19 +342,19 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel PixelGear][98], [Image En
 [01]: </news/images/FixelPixelGear2/Fixel PixelGear 2 Logo.png> "Fixel PixelGear 2 Icon"
 [02]: https://pskiss.com/retouch-pixelgear-2-quickstart-guide/ "PSKiss PixelGear 2 - Quick Start Guide"
 [03]: /support/fixel-pixelgear-2-installation-guide.html "Fixel PixelGear 2 Installation Guide"
-[98]: https://fixelalgorithms.co/products/pixelgear/ "Fixel PixelGear 2 - Keep It Smart and Simple Tools for Photographers and Retouchers - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[98]: /products/pixelgear/ "Fixel PixelGear 2 - Keep It Smart and Simple Tools for Photographers and Retouchers - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide001.jpg "Figure 001 - Reference Image"
 [Figure002]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide002.png "Figure 002 - PixelGear 2 User Interface (UI)"
 [Figure003]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide003.png "Figure 003 - PixelGear 2 User Interface (UI) - Color Range Button"
 [Figure004]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide004.png "Figure 004 - PixelGear 2 User Interface (UI) - Color Range Dialog Box"
 [Figure005]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide005.png "Figure 005 - PixelGear 2 User Interface (UI) - Color Range Dialog Box"
-[Figure006]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide006.png "Figure 006 - PixelGear 2 Skin Selection (Marching Ants)"
+[Figure006]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide006.jpg "Figure 006 - PixelGear 2 Skin Selection (Marching Ants)"
 [Figure007]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide007.png "Figure 007 - PixelGear 2 User Interface (UI) - Create Mask Button"
 [Figure008]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide008.png "Figure 008 - PixelGear 2 Skin Mask in Layers Panel"
 [Figure009]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide009.png "Figure 009 - PixelGear 2 SkinGear Preset Menu"
 [Figure010]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide010.png "Figure 010 - PixelGear 2 SkinGear Preset Menu"
-[Figure011]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide011.png "Figure 011 - PixelGear 2 SkinGear Parameters"
+[Figure011]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide011.jpg "Figure 011 - PixelGear 2 SkinGear Parameters"
 [Figure012]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide012.png "Figure 012 - PixelGear 2 Fine Tuning Skin Mask"
 [Figure013]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide013.jpg "Figure 013 - PixelGear 2 Fine Tuning Skin Mask"
 [Figure014]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide014.jpg "Figure 014 - PixelGear 2 Fine Tuning Skin Mask"
@@ -362,8 +362,8 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel PixelGear][98], [Image En
 [Figure016]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide016.jpg "Figure 016 - PixelGear 2 Fine Tuning Skin Mask"
 [Figure017]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide017.jpg "Figure 017 - PixelGear 2 Fine Tuning Skin Mask"
 [Figure018]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide018.png "Figure 018 - PixelGear 2 Removing Skin Defects"
-[Figure019]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide019.jpg "Figure 019 - PixelGear 2 Removing Skin Defects"
-[Figure020]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide020.png "Figure 020 - PixelGear 2 Removing Skin Defects"
+[Figure019]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide019.png "Figure 019 - PixelGear 2 Removing Skin Defects"
+[Figure020]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide020.jpg "Figure 020 - PixelGear 2 Removing Skin Defects"
 [Figure021]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide021.png "Figure 021 - PixelGear 2 Adding Grain"
 [Figure022]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide022.png "Figure 022 - PixelGear 2 Adding Grain"
 [Figure023]: /news/images/FixelPixelGear2/PixelGearQuickStartGuide023.png "Figure 023 - PixelGear 2 Using Presets"

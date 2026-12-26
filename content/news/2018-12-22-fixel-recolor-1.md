@@ -38,7 +38,7 @@ So what is Color Grading?
 Basically it means remapping of colors.  
 Where the target colors are composed from the Color Palette selected by the Retoucher / Photographer / Designer.
 There are many way to do so (The most general mapping tool would be curves) using tools in Photoshop.  
-Yet the most classic one is using [Gradient Map](https://helpx.adobe.com/il_en/photoshop/using/applying-special-color-effects-images.html#apply_a_gradient_map_to_an_image).  
+Yet the most classic one is using [Gradient Map](https://web.archive.org/web/20210301080049/https://helpx.adobe.com/il_en/photoshop/using/applying-special-color-effects-images.html#apply_a_gradient_map_to_an_image).  
 The Gradient Map of remaps image colors based on their Luminosity Values.  
 
 ![][Figure001]
@@ -214,7 +214,7 @@ Give it a try and share the results with us.
 We'd love to hear what you can do and what you think.
 
 ## Image Credit
- *	[Product Page - Artist Paint Brush and Palette](https://www.flickr.com/photos/30478819@N08/34870779781/) - Credit to [Marco Verch](https://www.flickr.com/photos/30478819@N08/).
+ *	[Product Page - Artist Paint Brush and Palette](https://web.archive.org/web/20190922062330/https://www.flickr.com/photos/30478819@N08/34870779781) - Credit to [Marco Verch](https://web.archive.org/web/20210111071137/https://www.flickr.com/photos/30478819@N08).
  *	[Product Page - Tangerine Sunset Hilltop](https://www.flickr.com/photos/lennykphotography/26573473081/) - [Credit to Lenny K Photography](https://www.flickr.com/photos/lennykphotography/).
  *	[Product Page - Girl in the Snow](https://pixabay.com/en/cold-snow-nature-fashion-hands-1284411/) - Credit to [Pexels](https://pixabay.com/en/users/Pexels-2286921/).
  *	[Product Page - The End Is Here](https://www.flickr.com/photos/15481483@N06/6282949189/) - Credit to [Missi](https://www.flickr.com/photos/15481483@N06/).
@@ -235,8 +235,8 @@ Key Words: [Fixel Algorithms][99], [Fixel][99], [Fixel Recolor][98], [Color Grad
 
 [01]: </news/images/FixelRecolor1/Fixel Recolor Icon.png> "Fixel Recolor Icon"
 [02]: https://twitter.com/CINEMAPALETTES "Cinema Palette"
-[98]: https://fixelalgorithms.co/products/recolor/ "Fixel Recolor - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In"
-[99]: https://fixelalgorithms.co "Fixel Algorithms"
+[98]: /products/recolor/ "Fixel Recolor - Recoloring, Color Grading and Style Transfer for Photographers and Designers - Adobe Photoshop Plug In"
+[99]: / "Fixel Algorithms"
 [Figure001]: /news/images/FixelRecolor1/PhotoshopGradientMap.png "Figure 001 - Photoshop Gradient Map Tool & Color Palette"
 [Figure002]: </news/images/FixelRecolor1/Fixel Recolor Blog - Reference Image.png> "Figure 002 - Reference Image"
 [Figure003]: /news/images/FixelRecolor1/ReferenceImage3DColorsCube.png "Figure 003 - Reference Image 3D Colors Cube"

@@ -7,11 +7,6 @@ outputs:
 - systemrequirements
 - versionhistory
 - upgradepolicy
-current: true
-weight: 10
-family_title: Contrastica
-aliases:
-- /products/contrastica/
 og:
   image: http://www.fixelalgorithms.co/products/contrastica3/images/PresentationImageSocial.png
   image_width: '600'

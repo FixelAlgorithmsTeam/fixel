@@ -71,7 +71,7 @@ resources:
   icon: detailizer-doc-sprite detailizer-quickstart
   text: A short PDF to get you started using the new version 2.5.
 - title: Fixel Detailizer 2.5 Blog Post
-  url: http://fixelalgorithms.co/news/2016/07/fixel-detailizer-2-ps/index.html
+  url: /news/2016/07/fixel-detailizer-2-ps/index.html
   icon: detailizer-doc-sprite detailizer-quickstart
   text: A short Blog Post about the story behind Fixel Detailizer and What's New on version 2.5.
 license: Multiplatform License

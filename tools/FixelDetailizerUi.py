@@ -23,6 +23,7 @@
 #
 # | Version | Date       | User        |Content / Changes                                                   |
 # |---------|------------|-------------|--------------------------------------------------------------------|
+# | 1.0.002 | 2026_12_26 | Royi Avital | Parts shared with `FixelContrasticaUi.py`                          |
 # | 1.0.001 | 2026_12_25 | Royi Avital | Images of the user guide                                           |
 # | 1.0.000 | 2026_12_22 | Royi Avital | First version                                                      |
 
@@ -88,8 +89,11 @@ D_CLR = {
     'tabBar'      : '#424242', 'white'       : '#ffffff', 'black'        : '#1b1b1b',
 }
 
+# The wordmark: (Text, font, color)
+L_WORD = [('Detail', 'textBold', D_CLR['logo']), ('izer', 'textBold', D_CLR['logoMuted']), ('4', 'textBold', D_CLR['logo'])]
+
 # The values shown in the panel
-L_BAND       = [('Small', 25), ('Medium Small', 40), ('Medium', 15), ('Medium Large', 65), ('Large', 125)]
+L_BAND      = [('Small', 25), ('Medium Small', 40), ('Medium', 15), ('Medium Large', 65), ('Large', 125)]
 BAND_MAX     = 250
 INTENSITY    = 75
 PRESET_NAME  = 'Custom'
@@ -225,32 +229,44 @@ def Chevron( valX: float, valY: float ) -> str:
 
     return f'<path fill="{D_CLR["text"]}" transform="translate({valX:g} {valY:g})" d="{CHEVRON_D}"/>'
 
-def Switch( valX: float, valY: float ) -> List[str]:
+def Switch( valX: float, valY: float, isOn: bool = True, offClr: str = D_CLR['muted'] ) -> List[str]:
     """
-    A toggle in its `ON` state, 56 x 22.
+    A toggle, 56 x 22.
     """
+
+    if isOn:
+        labelStr, labelX, labelClr, thumbX = 'ON', 17, D_CLR['accentOn'], 36
+    else:
+        labelStr, labelX, labelClr, thumbX = 'OFF', 39, offClr, 1
 
     return [
         Rect(valX, valY, 56, 22, D_CLR['switch'], D_CLR['switchBorder'], 4),
-        CenteredText('ON', 'uiSemi', 11, valX + 17, valY + 11, D_CLR['accentOn'], 0.3),
-        Rect(valX + 36, valY + 1, 17, 18, D_CLR['switchThumb'], D_CLR['buttonBorder'], 3),
+        CenteredText(labelStr, 'uiSemi', 11, valX + labelX, valY + 11, labelClr, 0.3),
+        Rect(valX + thumbX, valY + 1, 17, 18, D_CLR['switchThumb'], D_CLR['buttonBorder'], 3),
     ]
 
-def SliderRow( labelStr: str, valValue: int, valMax: int, valY: float ) -> List[str]:
+def SliderRow( labelStr: str, valValue: int, valMax: int, valY: float, valMin: int = 0, trackX: int = 121, trackWidth: int = 194,
+               boxX: int = 325, boxWidth: int = 38, isCentered: bool = False, tickClr: str = D_CLR['muted'] ) -> List[str]:
     """
     A row of a card: the label, the fader and the numeric box. `valY` is its top.
+    A centered fader has a tick at its middle.
     """
 
     valCenter = valY + 12
-    valThumbX = 121 + (valValue / valMax) * (194 - 11)
+    valThumbX = trackX + ((valValue - valMin) / (valMax - valMin)) * (trackWidth - 11)
     numStr    = str(valValue)
 
-    return [
+    lSvg = [
         Text(labelStr, 'ui', 11.5, 27, valCenter, D_CLR['text']),
-        Rect(121, valY + 8, 194, 7, D_CLR['track'], D_CLR['trackBorder'], 4),
+        Rect(trackX, valY + 8, trackWidth, 7, D_CLR['track'], D_CLR['trackBorder'], 4),
+    ]
+    if isCentered:
+        lSvg.append(f'<rect x="{trackX + trackWidth / 2:g}" y="{valY + 19:g}" width="1" height="4" fill="{tickClr}" opacity="0.65"/>')
+
+    return lSvg + [
         Rect(valThumbX, valY + 1, 11, 21, D_CLR['thumb'], D_CLR['thumbBorder'], 3),
-        Rect(325, valY, 38, 24, D_CLR['input'], D_CLR['inputBorder'], 3),
-        Text(numStr, 'ui', 12, 357 - TextWidth(numStr, 'ui', 12), valCenter, D_CLR['text']),
+        Rect(boxX, valY, boxWidth, 24, D_CLR['input'], D_CLR['inputBorder'], 3),
+        Text(numStr, 'ui', 12, boxX + boxWidth - 6 - TextWidth(numStr, 'ui', 12), valCenter, D_CLR['text']),
     ]
 
 def ButtonBar( valX: float, valY: float, valWidth: int, valHeight: int, lButton: List[Tuple[str, float]], iconSize: float ) -> List[str]:
@@ -278,13 +294,12 @@ def ButtonBar( valX: float, valY: float, valWidth: int, valHeight: int, lButton:
 
 # Parts of the image
 
-def Header() -> List[str]:
+def Header( lWord: List[Tuple[str, str, str]] ) -> List[str]:
     """
     The monogram and the wordmark, centered together.
     """
 
-    lWord     = [('Detail', 'textBold', D_CLR['logo']), ('izer', 'textBold', D_CLR['logoMuted']), ('4', 'textBold', D_CLR['logo'])]
-    valWord   = sum(TextWidth(wordStr, fontName, 30, -0.6) for wordStr, fontName, _ in lWord)
+    valWord  = sum(TextWidth(wordStr, fontName, 30, -0.6) for wordStr, fontName, _ in lWord)
     valLeft   = 15 + (360 - (32 + 10 + valWord)) / 2
     valX      = valLeft + 42
     lSvg      = [f'<g fill="{D_CLR["monogram"]}" transform="translate({valLeft + 1:.2f} 23.5) scale({30 / 1024:g}) translate(0 1024) scale(0.1 -0.1)">']
@@ -296,17 +311,35 @@ def Header() -> List[str]:
 
     return lSvg
 
+def Presets( presetName: str ) -> List[str]:
+    """
+    The presets bar.
+    """
+
+    lSvg  = [Text('Presets', 'ui', 11.5, 17, 81.5, D_CLR['text']), Rect(77, 69, 236, 25, D_CLR['button'], D_CLR['buttonBorder'], 4)]
+    lSvg += [Text(presetName, 'ui', 11.5, 85, 81.5, D_CLR['text']), Chevron(295, 78)]
+
+    return lSvg + ButtonBar(321, 69, 26, 23, [('plus', 1.0), ('trash', 0.36)], 12)
+
+def Footer( valY: float, mutedClr: str = D_CLR['muted'] ) -> List[str]:
+    """
+    The utility buttons and the copyright. `valY` is the top of the buttons.
+    """
+
+    lSvg  = ButtonBar(15, valY, 34, 27, [('home', 1.0), ('options', 1.0), ('guide', 1.0), ('about', 1.0)], 13)
+    lSvg.append(Text('© Fixel Algorithms', 'uiSemi', 10, 167, valY + 6.5, mutedClr, 3.1))
+    lSvg.append(Text('www.fixelalgorithms.co', 'uiSemi', 10, 167, valY + 21.5, mutedClr, 3.1))
+    lSvg.append(Rect(167, valY + 27, TextWidth('www.fixelalgorithms.co', 'uiSemi', 10, 3.1), 1, mutedClr))
+
+    return lSvg
+
 def Panel() -> List[str]:
     """
     The panel, in its own coordinates.
     """
 
-    lSvg = [Rect(0, 0, PANEL_WIDTH, PANEL_HEIGHT, D_CLR['panel'])] + Header()
-
-    # Presets
-    lSvg += [Text('Presets', 'ui', 11.5, 17, 81.5, D_CLR['text']), Rect(77, 69, 236, 25, D_CLR['button'], D_CLR['buttonBorder'], 4)]
-    lSvg += [Text(PRESET_NAME, 'ui', 11.5, 85, 81.5, D_CLR['text']), Chevron(295, 78)]
-    lSvg += ButtonBar(321, 69, 26, 23, [('plus', 1.0), ('trash', 0.36)], 12)
+    lSvg  = [Rect(0, 0, PANEL_WIDTH, PANEL_HEIGHT, D_CLR['panel'])] + Header(L_WORD)
+    lSvg += Presets(PRESET_NAME)
 
     # Contrast card
     lSvg += [Rect(15, 105, 360, 220, D_CLR['card'], '', 5), Rect(19, 105, 352, 1, D_CLR['cardBorder'])]
@@ -329,23 +362,17 @@ def Panel() -> List[str]:
     lSvg += [Rect(valResetX, 432, 70, 26, D_CLR['button'], D_CLR['buttonBorder'], 4), CenteredText('Cancel', 'uiSemi', 12, valResetX + 35, 445, D_CLR['text'])]
     lSvg += [Text('Preview', 'ui', 11.5, valPreviewX, 445, D_CLR['text'])] + Switch(319, 434)
 
-    # Footer
-    lSvg += ButtonBar(15, 481, 34, 27, [('home', 1.0), ('options', 1.0), ('guide', 1.0), ('about', 1.0)], 13)
-    lSvg.append(Text('© Fixel Algorithms', 'uiSemi', 10, 167, 487.5, D_CLR['muted'], 3.1))
-    lSvg.append(Text('www.fixelalgorithms.co', 'uiSemi', 10, 167, 502.5, D_CLR['muted'], 3.1))
-    lSvg.append(Rect(167, 508, TextWidth('www.fixelalgorithms.co', 'uiSemi', 10, 3.1), 1, D_CLR['muted']))
+    return lSvg + Footer(481)
 
-    return lSvg
-
-def TabBar() -> List[str]:
+def TabBar( titleStr: str ) -> List[str]:
     """
     The tab of the panel in Photoshop.
     """
 
-    valTabWidth = TextWidth('Fixel Detailizer 4 PS', 'uiBold', 11) + 18
+    valTabWidth = TextWidth(titleStr, 'uiBold', 11) + 18
     valRight    = PANEL_X + PANEL_WIDTH
     lSvg        = [Rect(PANEL_X, 8, PANEL_WIDTH, 28, D_CLR['tabBar']), Rect(PANEL_X, 8, valTabWidth, 28, D_CLR['panel'])]
-    lSvg.append(Text('Fixel Detailizer 4 PS', 'uiBold', 11, PANEL_X + 9, 22, D_CLR['text']))
+    lSvg.append(Text(titleStr, 'uiBold', 11, PANEL_X + 9, 22, D_CLR['text']))
     lSvg.append(f'<path fill="none" stroke="{D_CLR["text"]}" stroke-width="1.2" d="M{valRight - 39} 18.5l3.5 3.5-3.5 3.5M{valRight - 34} 18.5l3.5 3.5-3.5 3.5"/>')
     lSvg.append(Rect(valRight - 23, 16, 1, 12, D_CLR['muted']))
     lSvg += [Rect(valRight - 16, 18 + 3 * ii, 10, 1, D_CLR['text']) for ii in range(4)]
@@ -374,13 +401,13 @@ def NoteLine( lineStr: str, valX: float, valCenter: float, isRightAligned: bool 
 
     return lSvg
 
-def Notes() -> List[str]:
+def Notes( lNote: List[dict] ) -> List[str]:
     """
     The marked areas, the leader lines and the explanations.
     """
 
     lSvg = []
-    for dNote in L_NOTE:
+    for dNote in lNote:
         lineClr, fillClr                = dNote['clr']
         valX, valY, valWidth, valHeight = dNote['rect']
         valX, valY                      = valX + PANEL_X, valY + PANEL_Y
@@ -448,10 +475,10 @@ def WriteSvg( filePath: str, valWidth: int, valHeight: int, lBody: List[str] ) -
 
 def Main() -> None:
 
-    lPanel = TabBar() + [f'<g transform="translate({PANEL_X} {PANEL_Y})">'] + Panel() + ['</g>']
+    lPanel = TabBar('Fixel Detailizer 4 PS') + [f'<g transform="translate({PANEL_X} {PANEL_Y})">'] + Panel() + ['</g>']
 
     # The panel with its explanations
-    WriteSvg(EXPLAIN_FILE_PATH, CANVAS_WIDTH, CANVAS_HEIGHT, lPanel + Notes())
+    WriteSvg(EXPLAIN_FILE_PATH, CANVAS_WIDTH, CANVAS_HEIGHT, lPanel + Notes(L_NOTE))
 
     # The panel alone: moved to the corner of the image
     lBody = [f'<g transform="translate({-PANEL_X} {TAB_HEIGHT - PANEL_Y})">'] + lPanel + ['</g>']
