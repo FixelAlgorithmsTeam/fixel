@@ -33,7 +33,7 @@ This version adds the following features:
 This user guide presents [Fixel Contrastica 4][98] to the user with simple guidelines on how to use properly to achieve optimal results.
 
 
-{{< note >}}Fixel Contrastica 4 requires Adobe Photoshop 2027 (Version 28) on Windows (64 Bit) and a CPU with `AVX2` support. For Photoshop CC2017 → CC2021 and macOS the user should use [Fixel Contrastica 3](</products/contrastica3/> "Fixel Contrastica 3").{{< /note >}}
+{{< note >}}Fixel Contrastica 4 requires Adobe Photoshop 2027 (Version 28) on Windows (64 Bit) or macOS (14 and above). The CPU must be Apple Silicon (M1 and above) or an Intel / AMD CPU with `AVX2` support. For Photoshop CC2017 → CC2021 the user should use [Fixel Contrastica 3](</products/contrastica3/> "Fixel Contrastica 3").{{< /note >}}
 
 
 ## Installation
@@ -42,7 +42,7 @@ Please follow the following steps:
 
  *	Verify *Adobe Photoshop* is not running.
  *	Unzip the `ZIP` file downloaded on purchase.
- *	*Double Click* on `Fixel Contrastica 4 PS Windows.ccx` and follow instructions.  
+ *	*Double Click* on `Fixel Contrastica 4 PS.ccx` and follow instructions.  
 	The user may be asked for *Administrator* privileges in order to install the Plug In.
  *	Start *Adobe Photoshop* and launch the UI by going `Plugins -> Fixel Contrastica 4 PS` (See below).
 
@@ -100,7 +100,7 @@ As can be seen above, the Panel is composed of the following sections:
 	When set to `ON` the filter is applied on the *Luminosity* of the image only, so colors do not shift.  
 	When set to `OFF` the filter is applied on each color channel.
  *	Panel State Elements - *Apply*, *Cancel* and *Preview*.  
-	In case the `Live Preview` is disabled one must click on `Apply` to run the filter. The button *Cancel* sets the controls into their default values and restores the image. Holding `Alt` turns it into *Reset* which only resets the controls. The *Preview* button toggles between seeing the input image and the output image.
+	In case the `Live Preview` is disabled one must click on `Apply` to run the filter. The button *Cancel* sets the controls into their default values and restores the image. Holding `Alt` (`Option` on macOS) turns it into *Reset* which only resets the controls. The *Preview* button toggles between seeing the input image and the output image.
  *	Home Page, Options, User Guide and About Screen Link Buttons.  
 	Home Page opens a browser with the Fixel Website, Options opens the Options Window (See below) of the Plug In, User Guide open a web browser with this address and the About icon opens a window with the version string of the Plug In.
 

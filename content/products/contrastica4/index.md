@@ -74,15 +74,15 @@ resources:
   url: https://www.davidebarranca.com/2012/09/decomposing_sharpening_part_1
   icon: contrastica-doc-sprite contrastica-intro
   text: 'A series of blog posts by our <em>UI &amp; Photoshop wizard</em> <a href="https://www.davidebarranca.com/" target="_blank">Davide Barranca</a> about Decomposing Sharpening: <a href="https://www.davidebarranca.com/2012/09/decomposing_sharpening_part_1/" target="_blank">Part I</a>, <a href="https://www.davidebarranca.com/2012/09/decomposing-sharpening-part2-mistakes/" target="_blank">Part II</a>, <a href="https://www.davidebarranca.com/2012/09/decomposing-sharpening-part3-workaround/" target="_blank">Part III</a>, <a href="https://www.davidebarranca.com/2012/09/decomposing-sharpening-part4-the-lab-way/" target="_blank">Part IV</a>, <a href="https://www.davidebarranca.com/2012/09/decomposing-sharpening-part5-arithmetic-matters/" target="_blank">Part V</a>.'
-license: Windows License
+license: Multiplatform License
 price: $40.00
 buttons:
 - store: fastspring
   item: FixelContrastica4PS
   host: Photoshop
   range: '2027'
-  os: [Windows]
-  version: 4.0.0
+  os: [Windows, macOS]
+  version: 4.0.1
 reviews_intro: Fixel Contrastica is constantly among the <em>Best Sellers</em> list of Photoshop Plug In's at Adobe Exchange.
 reviews:
 - title: Quick &amp; Easy
@@ -121,25 +121,30 @@ schema:
 - property: datePublished
   content: '2026-12-26'
 - property: dateUpdated
-  content: '2026-12-26'
+  content: '2026-12-28'
 requirements:
   title: System Requirements
   html: |
     <h3 class="licensing-title">System Requirements</h3>
     <p>Hardware</p>
     <ul>
-    <li>Intel or AMD CPU (AVX2 Support required).</li>
+    <li>Intel or AMD CPU (AVX2 Support required) or Apple Silicon (M1 and above).</li>
     <li>8 GB of RAM (16 GB is recommended) or above.</li>
     </ul>
     <p>Operating System</p>
     <ul>
     <li>Windows (64 Bit Version).</li>
+    <li>macOS 14 and above.</li>
     </ul>
     <p>Host</p>
     <ul>
     <li>Adobe Photoshop 2027 (Version 28).</li>
     </ul>
 version_history:
+- version: 4.0.1 28/12/2026
+  notes:
+  - Support for macOS on Apple Silicon (M1 and above) and Intel.
+  md5: 2548f632d57d43ee6c5ad3a7a8b77e19
 - version: 4.0.0 26/12/2026
   notes:
   - Support for the new generation of Photoshop (2027).

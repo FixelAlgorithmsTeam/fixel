@@ -30,7 +30,7 @@ The page is current and `/products/contrastica/` points to it: `content/products
  - N7. At launch: add `og` and update the date and MD5 of the release.
  - N8. Write the intro blog post and add its link to the page.
  - N9. Replace the example images of the user guide, which are of Contrastica 3, and check its tips and settings on Contrastica 4.
- - N11. Test both manual installation methods of the installation guide on Photoshop 2027 (Operator).
+ - N11. Test both manual installation methods of the installation guide on Photoshop 2027, on Windows and macOS (Operator).
 
 ## Content
 

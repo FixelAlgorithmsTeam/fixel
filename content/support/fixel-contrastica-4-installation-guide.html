@@ -34,10 +34,9 @@ url: /support/fixel-contrastica-4-installation-guide.html
 						<dd>
 							When a user downloads the product it downloads a ZIP file which contain the following structure:
 							<ul>
-								<li><code>Fixel Contrastica 4 PS 4.0.0.zip</code> - The ZIP File container.</li>
+								<li><code>Fixel Contrastica 4 PS 4.0.1.zip</code> - The ZIP File container.</li>
 								<ul>
-									<li><code>Fixel Contrastica 4 PS Windows.ccx</code> - Windows Installer.</li>
-									<!-- <li><code>Fixel Contrastica &lt;MajorVersion&gt;.&lt;MinorVersion&gt;.&lt;BuildNumber&gt; - macOS Installer.dmg</code> - macOS Installer.</li> -->
+									<li><code>Fixel Contrastica 4 PS.ccx</code> - Installer for Windows and macOS.</li>
 									<li><code>Fixel Algorithms.url</code> - Link to Fixel Algorithms Website.</li>
 									<li><code>Fixel Contrastica 4 - Product Page.url</code> - Link to Fixel Contrastica 4 Product Page.</li>
 									<li><code>Fixel Contrastica 4 - User Guide.url</code> - Link to Fixel Contrastica 4 User Guide.</li>
@@ -56,18 +55,14 @@ url: /support/fixel-contrastica-4-installation-guide.html
 							<ol>
 								<li>Ensure Photoshop is closed.</li>
 								<li>Extract the ZIP file on the local hard drive.</li>
-								<li>Launch the installer:</li>
-								<ul>
-									<li>Windows - <code>Fixel Contrastica 4 PS Windows.ccx</code>.</li>
-									<!-- <li>macOS - <code>Fixel Contrastica &lt;MajorVersion&gt;.&lt;MinorVersion&gt;.&lt;BuildNumber&gt; - macOS Installer.dmg</code>.</li> -->
-								</ul>
+								<li>Launch the installer <code>Fixel Contrastica 4 PS.ccx</code> (The same file for Windows and macOS).</li>
 								<li>Follow installer instructions.</li>
 								<li>Start Photoshop.</li>
 								<li>Launch the Plug In by clicking <code>Plugins -> Fixel Contrastica 4 PS -> Fixel Contrastica 4 PS</code>.</li>
 							</ol>
 							<b>Remark</b>: Adobe Creative Cloud Desktop will classify the Plugin as external as it is not originated from Adobe Marketplace.  
 							To install it Adobe Creative Cloud will require accepting installing a non marketplace plugin. <br>
-							<b>Remark</b>: On Windows, a User Account Control (UAC) prompt may appear.
+							<b>Remark</b>: On Windows, a User Account Control (UAC) prompt may appear. On macOS, an administrator password may be required.
 							The installation is done by Adobe Creative Cloud Desktop, which requires Administrator rights.
 						</dd>
 					</div>
@@ -84,11 +79,15 @@ url: /support/fixel-contrastica-4-installation-guide.html
 							<ol>
 								<li>Ensure Photoshop is closed.</li>
 								<li>Extract the ZIP file on the local hard drive.</li>
-								<li>Extract <code>Fixel Contrastica 4 PS Windows.ccx</code>, using <a href="https://www.7-zip.org/" target="_blank">7-Zip</a> or WinRAR, into a folder named <code>Fixel Contrastica 4 PS Windows</code>.</li>
+								<li>Extract <code>Fixel Contrastica 4 PS.ccx</code> into a folder named <code>Fixel Contrastica 4 PS</code>, using:</li>
+								<ul>
+									<li>Windows - <a href="https://www.7-zip.org/" target="_blank">7-Zip</a> or WinRAR.</li>
+									<li>macOS - <a href="https://theunarchiver.com/" target="_blank">The Unarchiver</a> (Right click the file, then <code>Open With -> The Unarchiver</code>).</li>
+								</ul>
 								<li>Copy the extracted folder (Not the <code>.ccx</code> file) to:</li>
 								<ul>
 									<li>Windows - <code>C:\Program Files\Adobe\Adobe Photoshop 2027\Plug-ins\</code>.</li>
-									<!-- <li>macOS - <code>/Applications/Adobe Photoshop 2027/Plug-ins/</code>.</li> -->
+									<li>macOS - <code>/Applications/Adobe Photoshop 2027/Plug-ins/</code>.</li>
 								</ul>
 								Copying might require Administrator Privileges.
 								<li>Start Photoshop.</li>
@@ -99,10 +98,10 @@ url: /support/fixel-contrastica-4-installation-guide.html
 							<ol>
 								<li>Ensure Photoshop is closed.</li>
 								<li>Extract the ZIP file on the local hard drive.</li>
-								<li>Open the Command Prompt and run (Replace <code>&lt;Folder&gt;</code> with the folder of the extracted files):</li>
+								<li>Open the Command Prompt (Windows) or the Terminal (macOS) and run (Replace <code>&lt;Folder&gt;</code> with the folder of the extracted files):</li>
 								<ul>
-									<li>Windows - <code style="white-space:normal; overflow-wrap:anywhere">"C:\Program Files\Common Files\Adobe\Adobe Desktop Common\RemoteComponents\UPI\UnifiedPluginInstallerAgent\UnifiedPluginInstallerAgent.exe" /install "&lt;Folder&gt;\Fixel Contrastica 4 PS Windows.ccx"</code></li>
-									<!-- <li>macOS - <code style="white-space:normal; overflow-wrap:anywhere">"/Library/Application Support/Adobe/Adobe Desktop Common/RemoteComponents/UPI/UnifiedPluginInstallerAgent/UnifiedPluginInstallerAgent.app/Contents/MacOS/UnifiedPluginInstallerAgent" --install "&lt;Folder&gt;/&lt;FileName&gt;.ccx"</code></li> -->
+									<li>Windows - <code style="white-space:normal; overflow-wrap:anywhere">"C:\Program Files\Common Files\Adobe\Adobe Desktop Common\RemoteComponents\UPI\UnifiedPluginInstallerAgent\UnifiedPluginInstallerAgent.exe" /install "&lt;Folder&gt;\Fixel Contrastica 4 PS.ccx"</code></li>
+									<li>macOS - <code style="white-space:normal; overflow-wrap:anywhere">"/Library/Application Support/Adobe/Adobe Desktop Common/RemoteComponents/UPI/UnifiedPluginInstallerAgent/UnifiedPluginInstallerAgent.app/Contents/MacOS/UnifiedPluginInstallerAgent" --install "&lt;Folder&gt;/Fixel Contrastica 4 PS.ccx"</code></li>
 								</ul>
 								<li>Start Photoshop.</li>
 								<li>Launch the Plug In by clicking <code>Plugins -> Fixel Contrastica 4 PS -> Fixel Contrastica 4 PS</code>.</li>
@@ -144,6 +143,16 @@ url: /support/fixel-contrastica-4-installation-guide.html
 							The idea is enabling our customers verify they have the file we intended them to have. It is important in our days with many Malwares distributed using pirated software.<br>
 							The way to use it is after downloading the product you bought check its <em>MD5</em> value. One could do that using <a href="http://www.winmd5.com/" target="_blank">WinMd5Free</a> on Windows or <a href="https://www.garron.me/en/bits/how-to-md5sum-mac-os-x.html" target="_blank">md5sum on Mac OS X | check MD5 hashes</a> on macOS.<br>
 							Basically it verifies the digital signature of the file and ensures it is valid and its content is intact.
+						</dd>
+					</div>
+					<div class="def">
+						<dt>Fixel Contrastica 4.0.1</dt>
+						<dd>
+							<ul>
+								<li>File Name - <code>Fixel Contrastica 4 PS 4.0.1.zip</code>.</li>
+								<li>Creation Date - <code>28/12/2026</code>.</li>
+								<li>MD5 - <code>2548f632d57d43ee6c5ad3a7a8b77e19</code>.</li>
+							</ul>
 						</dd>
 					</div>
 					<div class="def">
