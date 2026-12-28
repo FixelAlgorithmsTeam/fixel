@@ -28,7 +28,7 @@ What's new compared to [Fixel Detailizer 3][02]:
  *	Modern Luminosity Spaces  
 	`Luminosity Mode` works in `YCgCo` (Default) or `Oklab`.
 
-Currently [Detailizer 4][98] supports only Windows.
+[Detailizer 4][98] is available for Windows and macOS.
 
 [Detailizer 4][98] main features are:
 

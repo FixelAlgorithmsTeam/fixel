@@ -72,15 +72,15 @@ resources:
   url: ../detailizer3/index.html
   icon: detailizer-doc-sprite detailizer-quickstart
   text: The previous version of Fixel Detailizer (Compatible with Photoshop CC2017 → CC2021).
-license: Windows License
+license: Multiplatform License
 price: $40.00
 buttons:
 - store: fastspring
   item: FixelDetailizer4PS
   host: Photoshop
   range: '2027'
-  os: [Windows]
-  version: 4.0.0
+  os: [Windows, macOS]
+  version: 4.0.1
 reviews_intro: Fixel Detailizer is constantly among the <em>Best Sellers</em> and <em>Top Rated</em> lists of Photoshop Plug In's at Adobe Exchange.
 reviews:
 - title: Most Effective Sharpening Tool
@@ -131,33 +131,38 @@ schema:
 - property: datePublished
   content: '2026-12-22'
 - property: dateUpdated
-  content: '2026-12-22'
+  content: '2026-12-28'
 requirements:
   title: System Requirements
   html: |
     <h3 class="licensing-title">System Requirements</h3>
     <p>Hardware</p>
     <ul>
-    <li>Intel or AMD CPU (AVX2 Support required).</li>
+    <li>Intel or AMD CPU (AVX2 Support required) or Apple Silicon (M1 and above).</li>
     <li>8 GB of RAM (16 GB is recommended) or above.</li>
     </ul>
     <p>Operating System</p>
     <ul>
     <li>Windows (64 Bit Version).</li>
+    <li>macOS 14 and above.</li>
     </ul>
     <p>Host</p>
     <ul>
     <li>Adobe Photoshop 2027 (Version 28).</li>
     </ul>
 version_history:
-- version: 4.0.0 22/12/2026
+- version: 4.0.1 28/12/2026
+  notes:
+  - Support for macOS on Apple Silicon (M1 and above).
+  md5: 999bf83ef76782933e956936dfba0651
+- version: 4.0.0 25/12/2026
   notes:
   - Support for the new generation of Photoshop (2027).
   - Faster execution with a fully independent image processing library.
   - New User Interface based on Adobe UXP.
   - <code>Luminosity Mode</code> works in <code>YCgCo</code> (Default) or <code>Oklab</code>.
   - Available for Windows.
-  md5: ea3d98d3dcfcb6855f513dc8c214ec6c
+  md5: 018e4341bb2fba02bf2fa4b9405c9516
 upgrade_policy: |
   <h3 class="licensing-title">Upgrade Policy</h3>
   <ul>

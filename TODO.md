@@ -10,14 +10,14 @@ Open tasks. Remove a task once it is done. Do not reuse its identifier.
 
 The page is live and `/products/detailizer/` points to it: `content/products/detailizer4/index.md`.
 
- - D1. Create the FastSpring product `FixelDetailizer4` and test the Buy button (Operator).
+ - D1. Create the FastSpring product `FixelDetailizer4PS` and test the Buy button (Operator).
  - D2. Replace the pictures borrowed from Detailizer 3: before / after examples and the presentation image.
  - D5. At launch: add `og` and update the date and MD5 of the release.
  - D6. Review `content/support/fixel-algorithms-support-detailizer4.html`. It is a copy of the support page: keep them in step or merge them.
  - D7. Review `content/news/2026-12-22-fixel-detailizer-4.md`. At launch update its date.
  - D8. Review the panel images, created by `tools/FixelDetailizerUi.py`.
  - D9. Replace the example images of the user guide, which are of Detailizer 3, and check its tips and settings on Detailizer 4.
- - D10. Test both manual installation methods of the installation guide on Photoshop 2027 (Operator).
+ - D10. Test both manual installation methods of the installation guide on Photoshop 2027, on Windows and macOS (Operator).
 
 ## Contrastica 4
 
