@@ -7,11 +7,6 @@ outputs:
 - systemrequirements
 - versionhistory
 - upgradepolicy
-current: true
-weight: 30
-family_title: EdgeHancer
-aliases:
-- /products/edgehancer/
 og:
   image: http://www.fixelalgorithms.co/products/edgehancer/images/FixelEdgeHancerSocialImage.png
   image_width: '300'

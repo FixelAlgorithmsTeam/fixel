@@ -32,6 +32,17 @@ The page is current and `/products/contrastica/` points to it: `content/products
  - N9. Replace the example images of the user guide, which are of Contrastica 3, and check its tips and settings on Contrastica 4.
  - N11. Test both manual installation methods of the installation guide on Photoshop 2027, on Windows and macOS (Operator).
 
+## EdgeHancer 4
+
+The page is current and `/products/edgehancer/` points to it: `content/products/edgehancer4/index.md`.
+
+ - E1. Create the FastSpring product `FixelEdgeHancer4PS` and test the Buy button (Operator).
+ - E2. Replace the pictures borrowed from EdgeHancer 3: before / after examples, the presentation image and the example images of the user guide. Check the tips and settings of the user guide on EdgeHancer 4.
+ - E3. Confirm the release notes, the upgrade policy and the system requirements (Operator).
+ - E4. Review the panel images, created by `tools/FixelEdgeHancerUi.py`.
+ - E8. Test both manual installation methods of the installation guide on Photoshop 2027, on Windows and macOS (Operator).
+ - E9. Write the intro blog post and add its link to the page.
+
 ## Content
 
  - C3. `static/products/NBPFreqsepControl2T.html` loads with no style: the host of its style sheets is gone. Several of its links are dead as well.
