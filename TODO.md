@@ -43,6 +43,18 @@ The page is current and `/products/edgehancer/` points to it: `content/products/
  - E8. Test both manual installation methods of the installation guide on Photoshop 2027, on Windows and macOS (Operator).
  - E9. Write the intro blog post and add its link to the page.
 
+## Zone Selector 3
+
+The page is current and `/products/zoneselector/` points to it: `content/products/zoneselector3/index.md`.
+
+ - Z1. Create the FastSpring product `FixelZoneSelector3PS` and test the Buy button (Operator).
+ - Z2. Replace the pictures borrowed from Zone Selector 2: the presentation image, the icon and the example images of the user guide. Check the tips and settings of the user guide on Zone Selector 3.
+ - Z3. Confirm the release notes of the version history (Operator).
+ - Z4. Review the panel images, created by `tools/FixelZoneSelectorUi.py`.
+ - Z6. Test both manual installation methods of the installation guide on Photoshop 2027, on Windows and macOS (Operator).
+ - Z7. Write the intro blog post and add its link to the page.
+ - Z8. The masks of `Image001.png` and `Image002.png` of the page are screen captures of Zone Selector 2. Replace them by ones of Zone Selector 3, see `tools/FixelZoneSelectorShowcase.py`.
+
 ## Content
 
  - C3. `static/products/NBPFreqsepControl2T.html` loads with no style: the host of its style sheets is gone. Several of its links are dead as well.

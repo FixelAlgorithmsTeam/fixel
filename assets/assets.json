@@ -67,5 +67,15 @@
   "products/recolor1/images/cold-1284411_1920.psd": {"size": 1370872, "sha256": "1a4e9530ee735fe680e726ec837e00016ce0a87410922c22b76df2ad5c5cb777"},
   "products/recolor1/images/recolor-features.tif": {"size": 42192, "sha256": "9299c07cf7791767eacafcebee303f0f8cf7dd3eb5e3769e8d4c4cac13bb6b00"},
   "products/zoneselector2/images/Image001.psd": {"size": 2977542, "sha256": "7fbd3df438dea1bd98f51863eff1457b32768ed373ff4d74156fdd9a56ed909a"},
-  "products/zoneselector2/images/Image002.psd": {"size": 23129494, "sha256": "b21bc31c11a446cb1dfc3d22cadc3a8f5e111ae8d4f2a3258eff6d20cc38e0e3"}
+  "products/zoneselector2/images/Image002.psd": {"size": 23129494, "sha256": "b21bc31c11a446cb1dfc3d22cadc3a8f5e111ae8d4f2a3258eff6d20cc38e0e3"},
+  "products/zoneselector3/Image001Mask.png": {"size": 398823, "sha256": "477f098ef1ec477325fab3c75ec086b23d784bdbd8a75529197f188b01e89c6f"},
+  "products/zoneselector3/Image001Photo.png": {"size": 993245, "sha256": "28bc058fb7904fc7b1adec79b1cfa344820b241e46dd1a3d2833331cbab4523e"},
+  "products/zoneselector3/Image002Highlights.png": {"size": 86296, "sha256": "67d94c84f21d62ad2bd35fcb8b0e6543116dc166b901024c084f6b77ba22a036"},
+  "products/zoneselector3/Image002Midtones.png": {"size": 492634, "sha256": "6d0058ca7928e7947cc9fef705094c6219193222c76c836989ace5d54cd62115"},
+  "products/zoneselector3/Image002MidtonesHighlights.png": {"size": 341487, "sha256": "d87a003d8705524e033f14bf9aa723460eb9ffec2233aed93debd2d6d0862a61"},
+  "products/zoneselector3/Image002Photo.png": {"size": 1149560, "sha256": "57ca349f4a4a91b57ce3dd4f2b684e7f61d1066ccece11276eba73a8f165f783"},
+  "products/zoneselector3/Image002Shadows.png": {"size": 401058, "sha256": "8dfaed2b2119582ca2488bae5d1dfaf4825af1aa9e8ddd143bc3368d47406bec"},
+  "products/zoneselector3/Image002ShadowsHighlights.png": {"size": 474397, "sha256": "597ecfcd2707fc1d2d09d082fa320e14e2de24075b0bed198075e219983d0f6d"},
+  "products/zoneselector3/Image002ShadowsMidtones.png": {"size": 286131, "sha256": "2130063abafcffc7219d1b2e527a5f32f5f86fcbe1efa6fac9ca87f7f7031132"},
+  "products/zoneselector3/Image002UserPreset.png": {"size": 828090, "sha256": "4a6300d6d946fe1238f3c136fbfc71916ade12f717251a3443df30ab441dc1c2"}
 }

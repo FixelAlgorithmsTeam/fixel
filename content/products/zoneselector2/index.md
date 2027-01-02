@@ -7,11 +7,6 @@ outputs:
 - systemrequirements
 - versionhistory
 - upgradepolicy
-current: true
-weight: 70
-family_title: Zone Selector
-aliases:
-- /products/zoneselector/
 og:
   image: http://www.fixelalgorithms.co/products/zoneselector/images/FixelZoneSelectorSocialImage.png
   image_width: '900'

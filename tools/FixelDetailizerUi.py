@@ -23,6 +23,7 @@
 #
 # | Version | Date       | User        |Content / Changes                                                   |
 # |---------|------------|-------------|--------------------------------------------------------------------|
+# | 1.0.003 | 2027_01_01 | Royi Avital | Parameters for `FixelZoneSelectorUi.py`                            |
 # | 1.0.002 | 2026_12_26 | Royi Avital | Parts shared with `FixelContrasticaUi.py`                          |
 # | 1.0.001 | 2026_12_25 | Royi Avital | Images of the user guide                                           |
 # | 1.0.000 | 2026_12_22 | Royi Avital | First version                                                      |
@@ -294,32 +295,32 @@ def ButtonBar( valX: float, valY: float, valWidth: int, valHeight: int, lButton:
 
 # Parts of the image
 
-def Header( lWord: List[Tuple[str, str, str]] ) -> List[str]:
+def Header( lWord: List[Tuple[str, str, str]], wordSize: int = 30 ) -> List[str]:
     """
     The monogram and the wordmark, centered together.
     """
 
-    valWord  = sum(TextWidth(wordStr, fontName, 30, -0.6) for wordStr, fontName, _ in lWord)
+    valWord  = sum(TextWidth(wordStr, fontName, wordSize, -0.6) for wordStr, fontName, _ in lWord)
     valLeft   = 15 + (360 - (32 + 10 + valWord)) / 2
     valX      = valLeft + 42
     lSvg      = [f'<g fill="{D_CLR["monogram"]}" transform="translate({valLeft + 1:.2f} 23.5) scale({30 / 1024:g}) translate(0 1024) scale(0.1 -0.1)">']
     lSvg     += [f'<path d="{pathStr}"/>' for pathStr in L_MONOGRAM_D] + ['</g>']
     lSvg.append(Text('Fixel', 'text', 12.5, valX + 1, 21, D_CLR['logoMuted'], 0.5))
     for wordStr, fontName, fillClr in lWord:
-        lSvg.append(Text(wordStr, fontName, 30, valX, 42.5, fillClr, -0.6))
-        valX += TextWidth(wordStr, fontName, 30, -0.6)
+        lSvg.append(Text(wordStr, fontName, wordSize, valX, 42.5, fillClr, -0.6))
+        valX += TextWidth(wordStr, fontName, wordSize, -0.6)
 
     return lSvg
 
-def Presets( presetName: str ) -> List[str]:
+def Presets( presetName: str, valY: float = 69, selectX: int = 77 ) -> List[str]:
     """
     The presets bar.
     """
 
-    lSvg  = [Text('Presets', 'ui', 11.5, 17, 81.5, D_CLR['text']), Rect(77, 69, 236, 25, D_CLR['button'], D_CLR['buttonBorder'], 4)]
-    lSvg += [Text(presetName, 'ui', 11.5, 85, 81.5, D_CLR['text']), Chevron(295, 78)]
+    lSvg  = [Text('Presets', 'ui', 11.5, 17, valY + 12.5, D_CLR['text']), Rect(selectX, valY, 313 - selectX, 25, D_CLR['button'], D_CLR['buttonBorder'], 4)]
+    lSvg += [Text(presetName, 'ui', 11.5, selectX + 8, valY + 12.5, D_CLR['text']), Chevron(295, valY + 9)]
 
-    return lSvg + ButtonBar(321, 69, 26, 23, [('plus', 1.0), ('trash', 0.36)], 12)
+    return lSvg + ButtonBar(321, valY, 26, 23, [('plus', 1.0), ('trash', 0.36)], 12)
 
 def Footer( valY: float, mutedClr: str = D_CLR['muted'] ) -> List[str]:
     """
@@ -432,29 +433,30 @@ def Notes( lNote: List[dict] ) -> List[str]:
     return lSvg
 
 
-def Options() -> List[str]:
+def Options( lOption: List[Tuple[str, str]] = L_OPTION, dialogWidth: int = DIALOG_WIDTH, labelRight: int = 116 ) -> List[str]:
     """
     The Options window, with the title bar of Photoshop.
     """
 
-    valRight = DIALOG_WIDTH - 16
-    lSvg     = [Rect(0, 0, DIALOG_WIDTH, DIALOG_TITLE_SIZE, D_CLR['white']), Rect(0, DIALOG_TITLE_SIZE, DIALOG_WIDTH, DIALOG_HEIGHT, D_CLR['panel'])]
+    valRight = dialogWidth - 16
+    ctrlX    = labelRight + 10
+    lSvg     = [Rect(0, 0, dialogWidth, DIALOG_TITLE_SIZE, D_CLR['white']), Rect(0, DIALOG_TITLE_SIZE, dialogWidth, DIALOG_HEIGHT, D_CLR['panel'])]
     lSvg.append(Text('Options', 'ui', 12, 12, DIALOG_TITLE_SIZE / 2, D_CLR['black']))
-    lSvg.append(f'<path stroke="{D_CLR["black"]}" d="M{DIALOG_WIDTH - 22} 11l10 10M{DIALOG_WIDTH - 12} 11l-10 10"/>')
+    lSvg.append(f'<path stroke="{D_CLR["black"]}" d="M{dialogWidth - 22} 11l10 10M{dialogWidth - 12} 11l-10 10"/>')
     lSvg.append(f'<g transform="translate(0 {DIALOG_TITLE_SIZE})">')
 
     # The rows: (Top, height), a divider is between the 3rd and the 4th
-    for (labelStr, valueStr), (valY, valHeight) in zip(L_OPTION, [(16, 22), (48, 25), (83, 25), (123, 25), (158, 25)]):
+    for (labelStr, valueStr), (valY, valHeight) in zip(lOption, [(16, 22), (48, 25), (83, 25), (123, 25), (158, 25)]):
         valCenter = valY + valHeight / 2
-        lSvg.append(Text(labelStr, 'ui', 11.5, 116 - TextWidth(labelStr, 'ui', 11.5), valCenter, D_CLR['text']))
+        lSvg.append(Text(labelStr, 'ui', 11.5, labelRight - TextWidth(labelStr, 'ui', 11.5), valCenter, D_CLR['text']))
         if valueStr:
-            lSvg += [Rect(126, valY, valRight - 126, valHeight, D_CLR['button'], D_CLR['buttonBorder'], 4)]
-            lSvg += [Text(valueStr, 'ui', 11.5, 134, valCenter, D_CLR['text']), Chevron(valRight - 18, valCenter - 3.5)]
+            lSvg += [Rect(ctrlX, valY, valRight - ctrlX, valHeight, D_CLR['button'], D_CLR['buttonBorder'], 4)]
+            lSvg += [Text(valueStr, 'ui', 11.5, ctrlX + 8, valCenter, D_CLR['text']), Chevron(valRight - 18, valCenter - 3.5)]
         else:
-            lSvg += Switch(126, valY)
+            lSvg += Switch(ctrlX, valY)
 
     lSvg.append(Rect(16, 120, valRight - 16, 1, D_CLR['trackBorder']))
-    lSvg += [Rect(16, 198, valRight - 16, 27, D_CLR['button'], D_CLR['buttonBorder'], 4), CenteredText('Close', 'uiSemi', 12, DIALOG_WIDTH / 2, 211.5, D_CLR['text'])]
+    lSvg += [Rect(16, 198, valRight - 16, 27, D_CLR['button'], D_CLR['buttonBorder'], 4), CenteredText('Close', 'uiSemi', 12, dialogWidth / 2, 211.5, D_CLR['text'])]
 
     return lSvg + ['</g>']
 
