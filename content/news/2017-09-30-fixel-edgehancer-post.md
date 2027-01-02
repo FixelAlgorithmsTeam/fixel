@@ -3,6 +3,7 @@ title: Fixel EdgeHancer Basics 001
 date: 2017-09-30
 author: Fixel Algorithms
 slug: fixel-edgehancer-post
+tags: [EdgeHancer, Sharpening, Tutorial]
 ---
 ![Fixel EdgeHnacer Basics][1]
 

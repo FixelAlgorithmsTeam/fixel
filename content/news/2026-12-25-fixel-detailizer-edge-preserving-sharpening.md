@@ -3,6 +3,7 @@ title: Fixel Detailizer - Multi Scale Edge Preserving & Halos Free Sharpening
 date: 2026-12-25
 author: Fixel Algorithms
 slug: fixel-detailizer-edge-preserving-sharpening
+tags: [Detailizer, Sharpening, Tutorial]
 ---
 ![Fixel Detailizer Multi Scale Detail Booster Adobe Photoshop Plug In][01]
 

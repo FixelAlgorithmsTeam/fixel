@@ -4,6 +4,7 @@ date: 2019-04-13
 author: Fixel Algorithms
 hidden: true
 slug: fixel-pixelgear-2-user-guide
+tags: [PixelGear, Sharpening, Contrast, User Guide, Video]
 ---
 ![Fixel PixelGear 2 Photoshop Plug In][01]
 

@@ -3,6 +3,7 @@ title: Fixel FFT Wizard 1
 date: 2018-07-21
 author: Fixel Algorithms
 slug: fixel-fft-wizard-1-ps
+tags: [FFT Wizard, Restoration, Release, Tutorial]
 ---
 ![Fixel FFT Wizard 1 Photoshop Plug In][01]
 

@@ -5,6 +5,7 @@
 		<div class="news-wrapper">
 			<article class="row news-article">
 				<h3 class="news-title">{{ .Title }} <span class="news-date">{{ .Date.Format "2 January 2006" }}</span></h3>
+				{{ partial "news-tags.html" . }}
 				{{ .Content }}
 			</article>	
 		</div>

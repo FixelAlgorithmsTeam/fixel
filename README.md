@@ -22,7 +22,7 @@ There is no theme, no npm and no asset pipeline.
 | `assets/`             | Source files (PSD, TIFF) and fonts. Not in Git, see Assets below             |
 | `archetypes/`         | The template of a new product page                                           |
 | `tools/`              | Site checker and its address lists, asset, logo and product image scripts    |
-| `hugo.toml`           | Configuration: permalinks, pagination, Markdown and popup output formats     |
+| `hugo.toml`           | Configuration: permalinks, pagination, tags, Markdown and popup formats      |
 | `.github/workflows/`  | The publishing workflow                                                      |
 
 Files in `static/` are kept out of Git LFS by the last rule in `.gitattributes`, as the publishing build does not download them.
@@ -38,6 +38,7 @@ Files in `static/` are kept out of Git LFS by the last rule in `.gitattributes`,
 | `/products/<family>/`              | `aliases` of the current product          | `alias.html` (Redirect)       |
 | `/news/`, `/news/page/<n>/`        | `content/news/`                           | `news/section.html`           |
 | `/news/<yyyy>/<mm>/<slug>/`        | `content/news/<file>.md`                  | `news/page.html`              |
+| `/news/tags/`, `/news/tags/<tag>/` | `tags` of the posts                       | `taxonomy.html`, `term.html`  |
 | `/support/`, `/support/<page>`     | `content/support/*.html`                  | `section.html`, `page.html`   |
 | `/buy/` and its popups             | `content/buy/_index.html`, `static/buy/`  | `section.html`                |
 | `/rss.xml`                         | The posts                                 | `home.rss.xml`                |
@@ -62,7 +63,7 @@ There is no `/products/` list page. `static/news/page2/` and `page3/` redirect o
 | `sidebar`           | Follows the scroll position in the product sidebar                            |
 | `math`              | Loads MathJax: `$...$` and `$$...$$`                                          |
 | `beforeafter`       | Loads the before / after slider on a post. Products get it from `showcase`    |
-| `hidden`            | The post is not listed in the news and the RSS (User guides)                  |
+| `hidden`            | Not listed in the news and the RSS, only under its tags (User guides)         |
 | `draft`             | The page is not built. Preview with `hugo server -D`                          |
 
 ### Product Pages
@@ -100,6 +101,11 @@ The sections come in this order, each by a partial in `layouts/_partials/product
  - Pictures are in `static/news/images/` and are referenced as `/news/images/<file>`.
  - Shortcodes: `note`, `tip`, `warning`, `important` (Inner text), `callout` (`type`), `img`, `image-user`,
    `before-after`, `carousel` (Lists separated by `|`), `youtube-embed` (`id`) and `mailchimp`.
+ - `tags` is a list taken from the ones below. The `Key Words` line at the end of a post is separate (For search engines).
+     - Product: `Detailizer`, `Contrastica`, `EdgeHancer`, `Zone Selector`, `Recolor`, `FFT Wizard` and `PixelGear`.
+     - Topic: `Sharpening`, `Contrast`, `Luminosity Masks`, `Color Grading` and `Restoration`.
+     - Type: `Release`, `User Guide`, `Tutorial` and `Video` (The post embeds a video).
+ - A new tag creates a new address. Add it to `tools/URL_INVENTORY.txt`.
 
 ### Support and Buy Pages
 

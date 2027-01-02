@@ -3,6 +3,7 @@ title: Fixel Recolor
 date: 2018-12-22
 author: Fixel Algorithms
 slug: fixel-recolor-1
+tags: [Recolor, Color Grading, Release]
 ---
 ![Fixel Recolor Photoshop Plug In][01]
 

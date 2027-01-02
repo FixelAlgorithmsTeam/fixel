@@ -5,12 +5,11 @@ author: Fixel Algorithms
 hidden: true
 beforeafter: true
 slug: fixel-fft-wizard-2-user-guide
+tags: [FFT Wizard, Restoration, User Guide, Video]
 ---
-
+![Fixel FFT Wizard 2 - Simple, Smart & Effective Zone System Luminosity Masks Generator Plug In for Adobe Photoshop][01]
 
 <!--more-->
-
-![Fixel FFT Wizard 2 - Simple, Smart & Effective Zone System Luminosity Masks Generator Plug In for Adobe Photoshop][01]
 
 # Fixel FFT Wizard 2 - Free Pattern Suppression Fast Fourier Transform FFT Plug In for Photoshop - User Guide
 

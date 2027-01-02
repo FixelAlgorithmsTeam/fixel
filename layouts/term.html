@@ -1,0 +1,12 @@
+{{- /* A tag: all of its posts, including the hidden ones (User guides) */ -}}
+{{ define "main" }}
+<section class="container">
+	<div class="row">
+		<h1 class="home-title" style="margin-bottom:10px">{{ .Title }}</h1>
+		<p class="product-subtitle text-center">News and Guides Tagged {{ .Title }}</p>
+		<p class="text-center"><a class="news-tag" href="{{ .Parent.RelPermalink }}">All Tags</a></p>
+	</div>
+</section>
+
+{{ partial "news-list.html" .Pages }}
+{{ end }}

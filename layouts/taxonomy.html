@@ -1,0 +1,19 @@
+{{- /* All the tags of the news with their number of posts */ -}}
+{{ define "main" }}
+<section class="container">
+	<div class="row">
+		<h1 class="home-title" style="margin-bottom:10px">Tags</h1>
+		<p class="product-subtitle text-center">Browse the News by Tag</p>
+	</div>
+</section>
+
+<section>
+	<div class="container">
+		<div class="news-wrapper text-center">
+			{{ range .Data.Terms.Alphabetical }}
+			<a class="news-tag news-tag-large" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }} ({{ .Count }})</a>
+			{{ end }}
+		</div>
+	</div>
+</section>
+{{ end }}

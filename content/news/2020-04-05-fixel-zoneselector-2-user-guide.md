@@ -5,12 +5,11 @@ author: Fixel Algorithms
 hidden: true
 beforeafter: true
 slug: fixel-zoneselector-2-user-guide
+tags: [Zone Selector, Luminosity Masks, User Guide]
 ---
-
+![Fixel Zone Selector 2 - Simple, Smart & Effective Zone System Luminosity Masks Generator Plug In for Adobe Photoshop][01]
 
 <!--more-->
-
-![Fixel Zone Selector 2 - Simple, Smart & Effective Zone System Luminosity Masks Generator Plug In for Adobe Photoshop][01]
 
 # Fixel Zone Selector 2 - Simple, Smart & Effective Zone System Luminosity Masks Generator Plug In for Adobe Photoshop - User Guide
 

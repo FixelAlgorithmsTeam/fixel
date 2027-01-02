@@ -3,6 +3,7 @@ title: Fixel Detailizer 4 - Multi Scale, Edge Preserving & Halos Free Sharpening
 date: 2026-12-22
 author: Fixel Algorithms
 slug: fixel-detailizer-4
+tags: [Detailizer, Sharpening, Release]
 ---
 Our newest product, [Fixel Detailizer 4][98] is [Fixel][99]'s new generation of Multi Scale Details Enhancer.  
 It brings Detailizer to the new generation of Photoshop with a new engine and a new User Interface.

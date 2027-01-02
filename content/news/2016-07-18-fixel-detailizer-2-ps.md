@@ -3,6 +3,7 @@ title: Fixel Detailizer 2.5 PS
 date: 2016-07-18
 author: Fixel Algorithms
 slug: fixel-detailizer-2-ps
+tags: [Detailizer, Sharpening, Release]
 ---
 ![Fixel Detailizer 2][1]
 

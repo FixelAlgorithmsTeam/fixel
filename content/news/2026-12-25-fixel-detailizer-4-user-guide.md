@@ -4,6 +4,7 @@ date: 2026-12-25
 author: Fixel Algorithms
 hidden: true
 slug: fixel-detailizer-4-user-guide
+tags: [Detailizer, Sharpening, User Guide]
 ---
 ![Fixel Detailizer 4 Multi Scale Detail Booster Adobe Photoshop Plug In][01]
 

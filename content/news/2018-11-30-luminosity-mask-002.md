@@ -4,6 +4,7 @@ date: 2018-11-30
 author: Fixel Algorithms
 math: true
 slug: luminosity-mask-002
+tags: [Zone Selector, Luminosity Masks, Tutorial]
 ---
 ![Luminosity Mask 002][1]
 

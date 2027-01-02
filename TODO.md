@@ -58,7 +58,6 @@ The page is current and `/products/zoneselector/` points to it: `content/product
 ## Content
 
  - C3. `static/products/NBPFreqsepControl2T.html` loads with no style: the host of its style sheets is gone. Several of its links are dead as well.
- - C4. The 2 videos of `content/news/2017-03-09-fixel-detailizer-post.md` do not play: Vimeo does not serve them. Restore them on Vimeo or remove them (Operator).
  - C5. Open in a browser the external links which block automated checks: `pskiss.com`, `creativemarket.com`, `pixabay.com`, `pexels.com`, `dpreview.com`, `reddit.com`, `unsplash.com` and `instagram.com` (Operator).
 
 ## Tools

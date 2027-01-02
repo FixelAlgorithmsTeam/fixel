@@ -1,0 +1,7 @@
+{{- /* The tags of a post, shown under its title. Context: the post. */ -}}
+{{ with .GetTerms "tags" }}
+<p class="news-tags">
+	{{ range . }}<a class="news-tag" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+	{{ end }}
+</p>
+{{ end }}

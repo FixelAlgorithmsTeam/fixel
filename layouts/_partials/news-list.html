@@ -1,0 +1,19 @@
+{{- /* The list of posts of a news page or of a tag page. Context: the posts. */ -}}
+<section>
+	<div class="container">
+		<div class="news-wrapper">
+			{{ $numPosts := len . }}
+			{{ range $i, $post := . }}
+			<article class="row news-article">
+
+				<h3 class="news-title"><a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> <span class="news-date">{{ $post.Date.Format "02 January 2006" }}</span></h3>
+				{{ partial "news-tags.html" $post }}
+				{{ $post.Summary }}
+			</article>
+			{{ if lt (add $i 1) $numPosts }}
+				<hr class="hr-products" style="margin-top: 30px; margin-bottom:10px">
+			{{ end }}
+			{{ end }}
+		</div>
+	</div>
+</section>

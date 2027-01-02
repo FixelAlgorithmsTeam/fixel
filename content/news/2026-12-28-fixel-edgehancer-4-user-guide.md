@@ -4,6 +4,7 @@ date: 2026-12-28
 author: Fixel Algorithms
 hidden: true
 slug: fixel-edgehancer-4-user-guide
+tags: [EdgeHancer, Sharpening, User Guide]
 ---
 ![Fixel EdgeHancer 4 Simple, Smart & Effective Edge Enhancer Adobe Photoshop Plug In][01]
 

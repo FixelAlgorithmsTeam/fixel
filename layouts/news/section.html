@@ -3,26 +3,12 @@
 	<div class="row">
 		<h1 class="home-title" style="margin-bottom:10px">News and Updates</h1>
 		<p class="product-subtitle text-center">A Blog from the Developers</p>
-	</div>  
+		{{ with site.GetPage "/tags" }}<p class="text-center"><a class="news-tag" href="{{ .RelPermalink }}">All Tags</a></p>{{ end }}
+	</div>
 </section>
 
 {{ $pager := .Paginate (where .RegularPages "Params.hidden" "ne" true) }}
-<section>
-	<div class="container">
-		<div class="news-wrapper">
-			{{ range $i, $post := $pager.Pages }}
-			<article class="row news-article">
-
-				<h3 class="news-title"><a href="{{ $post.RelPermalink }}">{{ $post.Title }}</a> <span class="news-date">{{ $post.Date.Format "02 January 2006" }}</span></h3>
-				{{ $post.Summary }}
-			</article>
-			{{ if ne $i 4 }}
-				<hr class="hr-products" style="margin-top: 30px; margin-bottom:10px">
-			{{ end }}
-			{{ end }}
-		</div>
-	</div>
-</section>
+{{ partial "news-list.html" $pager.Pages }}
 
 {{ if gt $pager.TotalPages 1 }}
 	<section class="container">

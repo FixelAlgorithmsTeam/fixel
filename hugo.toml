@@ -3,7 +3,6 @@ baseURL = "https://fixelalgorithms.co/"
 locale = "en-us"
 title = "Fixel Algorithms"
 timeZone = "America/New_York"
-disableKinds = ["taxonomy", "term"]
 disableHugoGeneratorInject = true
 enableRobotsTXT = false                       # robots.txt is shipped from static/
 
@@ -18,6 +17,21 @@ enableRobotsTXT = false                       # robots.txt is shipped from stati
 [permalinks]
   [permalinks.page]
     news = "/news/:year/:month/:slug/"
+  [permalinks.taxonomy]
+    tags = "/news/tags/"
+  [permalinks.term]
+    tags = "/news/tags/:slug/"
+
+# Tags of the news posts
+[taxonomies]
+  tag = "tags"
+
+# The tag pages belong to the news, so they light its menu tab
+[[cascade]]
+  [cascade.params]
+    class = "news"
+  [cascade.target]
+    kind = "{taxonomy,term}"
 
 [markup]
   [markup.goldmark]
@@ -44,6 +58,8 @@ enableRobotsTXT = false                       # robots.txt is shipped from stati
   home = ["html", "rss"]
   section = ["html"]
   page = ["html"]
+  taxonomy = ["html"]
+  term = ["html"]
 
 # Popup fragments, generated per product from its front matter
 [outputFormats]

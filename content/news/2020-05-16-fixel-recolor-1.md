@@ -4,6 +4,7 @@ date: 2020-05-16
 author: Fixel Algorithms
 beforeafter: true
 slug: fixel-recolor-1
+tags: [Recolor, Color Grading, Release]
 ---
 ![Fixel Recolor 1.5 - Machine Learning Powered, Recoloring, Color Grading and Style Transfer Photoshop Plug In for Photographers and Designers][01]
 We at [Fixel Algorithms][99], have spent the last few months working on [Fixel Recolor 1.5][98].  

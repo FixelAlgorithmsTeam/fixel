@@ -4,6 +4,7 @@ date: 2026-12-26
 author: Fixel Algorithms
 hidden: true
 slug: fixel-contrastica-4-user-guide
+tags: [Contrastica, Contrast, User Guide]
 ---
 ![Fixel Contrastica 4 Smart and Simple Local and Global Contrast Intensifier Plug In for Adobe Photoshop][01]
 
